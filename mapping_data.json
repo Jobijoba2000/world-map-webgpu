@@ -1,0 +1,4283 @@
+{
+  "results": [
+    {
+      "ne_name": "Indonesia",
+      "ne_adm0_a3": "IDN",
+      "ne_sov_a3": "IDN",
+      "ne_gu_a3": "IDN",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "IDN"
+      ],
+      "gadm_match": "IDN",
+      "gadm_file": "gadm41_IDN_0.json",
+      "gadm_country": "Indonesia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Malaysia",
+      "ne_adm0_a3": "MYS",
+      "ne_sov_a3": "MYS",
+      "ne_gu_a3": "MYS",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "MYS"
+      ],
+      "gadm_match": "MYS",
+      "gadm_file": "gadm41_MYS_0.json",
+      "gadm_country": "Malaysia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Chile",
+      "ne_adm0_a3": "CHL",
+      "ne_sov_a3": "CHL",
+      "ne_gu_a3": "CHL",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "CHL"
+      ],
+      "gadm_match": "CHL",
+      "gadm_file": "gadm41_CHL_0.json",
+      "gadm_country": "Chile",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Bolivia",
+      "ne_adm0_a3": "BOL",
+      "ne_sov_a3": "BOL",
+      "ne_gu_a3": "BOL",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "BOL"
+      ],
+      "gadm_match": "BOL",
+      "gadm_file": "gadm41_BOL_0.json",
+      "gadm_country": "Bolivia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Peru",
+      "ne_adm0_a3": "PER",
+      "ne_sov_a3": "PER",
+      "ne_gu_a3": "PER",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "PER"
+      ],
+      "gadm_match": "PER",
+      "gadm_file": "gadm41_PER_0.json",
+      "gadm_country": "Peru",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Argentina",
+      "ne_adm0_a3": "ARG",
+      "ne_sov_a3": "ARG",
+      "ne_gu_a3": "ARG",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "ARG"
+      ],
+      "gadm_match": "ARG",
+      "gadm_file": "gadm41_ARG_0.json",
+      "gadm_country": "Argentina",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Dhekelia",
+      "ne_adm0_a3": "ESB",
+      "ne_sov_a3": "GB1",
+      "ne_gu_a3": "ESB",
+      "ne_type": "Dependency",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "ESB"
+      ],
+      "gadm_match": null,
+      "gadm_file": null,
+      "gadm_country": null,
+      "gadm_features": null,
+      "status": "NO_GADM"
+    },
+    {
+      "ne_name": "Cyprus",
+      "ne_adm0_a3": "CYP",
+      "ne_sov_a3": "CYP",
+      "ne_gu_a3": "CYP",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "CYP"
+      ],
+      "gadm_match": "CYP",
+      "gadm_file": "gadm41_CYP_0.json",
+      "gadm_country": "Cyprus",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "India",
+      "ne_adm0_a3": "IND",
+      "ne_sov_a3": "IND",
+      "ne_gu_a3": "IND",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "IND"
+      ],
+      "gadm_match": "IND",
+      "gadm_file": "gadm41_IND_0.json",
+      "gadm_country": "India",
+      "gadm_features": 6,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "China",
+      "ne_adm0_a3": "CHN",
+      "ne_sov_a3": "CH1",
+      "ne_gu_a3": "CHN",
+      "ne_type": "Country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "CHN"
+      ],
+      "gadm_match": "CHN",
+      "gadm_file": "gadm41_CHN_0.json",
+      "gadm_country": "China",
+      "gadm_features": 4,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Israel",
+      "ne_adm0_a3": "ISR",
+      "ne_sov_a3": "IS1",
+      "ne_gu_a3": "ISR",
+      "ne_type": "Disputed",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "ISR"
+      ],
+      "gadm_match": "ISR",
+      "gadm_file": "gadm41_ISR_0.json",
+      "gadm_country": "Israel",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Palestine",
+      "ne_adm0_a3": "PSX",
+      "ne_sov_a3": "IS1",
+      "ne_gu_a3": "PSX",
+      "ne_type": "Indeterminate",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "PSX",
+        "PSE",
+        "WBG"
+      ],
+      "gadm_match": "PSE",
+      "gadm_file": "gadm41_PSE_0.json",
+      "gadm_country": "Palestine",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Lebanon",
+      "ne_adm0_a3": "LBN",
+      "ne_sov_a3": "LBN",
+      "ne_gu_a3": "LBN",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "LBN"
+      ],
+      "gadm_match": "LBN",
+      "gadm_file": "gadm41_LBN_0.json",
+      "gadm_country": "Lebanon",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Ethiopia",
+      "ne_adm0_a3": "ETH",
+      "ne_sov_a3": "ETH",
+      "ne_gu_a3": "ETH",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "ETH"
+      ],
+      "gadm_match": "ETH",
+      "gadm_file": "gadm41_ETH_0.json",
+      "gadm_country": "Ethiopia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "S. Sudan",
+      "ne_adm0_a3": "SDS",
+      "ne_sov_a3": "SDS",
+      "ne_gu_a3": "SDS",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "SDS",
+        "SSD"
+      ],
+      "gadm_match": "SSD",
+      "gadm_file": "gadm41_SSD_0.json",
+      "gadm_country": "SouthSudan",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Somalia",
+      "ne_adm0_a3": "SOM",
+      "ne_sov_a3": "SOM",
+      "ne_gu_a3": "SOM",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "SOM"
+      ],
+      "gadm_match": "SOM",
+      "gadm_file": "gadm41_SOM_0.json",
+      "gadm_country": "Somalia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Kenya",
+      "ne_adm0_a3": "KEN",
+      "ne_sov_a3": "KEN",
+      "ne_gu_a3": "KEN",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "KEN"
+      ],
+      "gadm_match": "KEN",
+      "gadm_file": "gadm41_KEN_0.json",
+      "gadm_country": "Kenya",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Malawi",
+      "ne_adm0_a3": "MWI",
+      "ne_sov_a3": "MWI",
+      "ne_gu_a3": "MWI",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "MWI"
+      ],
+      "gadm_match": "MWI",
+      "gadm_file": "gadm41_MWI_0.json",
+      "gadm_country": "Malawi",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Tanzania",
+      "ne_adm0_a3": "TZA",
+      "ne_sov_a3": "TZA",
+      "ne_gu_a3": "TZA",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "TZA"
+      ],
+      "gadm_match": "TZA",
+      "gadm_file": "gadm41_TZA_0.json",
+      "gadm_country": "Tanzania",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Syria",
+      "ne_adm0_a3": "SYR",
+      "ne_sov_a3": "SYR",
+      "ne_gu_a3": "SYR",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "SYR"
+      ],
+      "gadm_match": "SYR",
+      "gadm_file": "gadm41_SYR_0.json",
+      "gadm_country": "Syria",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Somaliland",
+      "ne_adm0_a3": "SOL",
+      "ne_sov_a3": "SOL",
+      "ne_gu_a3": "SOL",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "SOL",
+        "SOM"
+      ],
+      "gadm_match": "SOM",
+      "gadm_file": "gadm41_SOM_0.json",
+      "gadm_country": "Somalia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "France",
+      "ne_adm0_a3": "FRA",
+      "ne_sov_a3": "FR1",
+      "ne_gu_a3": "FRA",
+      "ne_type": "Country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "FRA"
+      ],
+      "gadm_match": "FRA",
+      "gadm_file": "gadm41_FRA_0.json",
+      "gadm_country": "France",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Suriname",
+      "ne_adm0_a3": "SUR",
+      "ne_sov_a3": "SUR",
+      "ne_gu_a3": "SUR",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "SUR"
+      ],
+      "gadm_match": "SUR",
+      "gadm_file": "gadm41_SUR_0.json",
+      "gadm_country": "Suriname",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Guyana",
+      "ne_adm0_a3": "GUY",
+      "ne_sov_a3": "GUY",
+      "ne_gu_a3": "GUY",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "GUY"
+      ],
+      "gadm_match": "GUY",
+      "gadm_file": "gadm41_GUY_0.json",
+      "gadm_country": "Guyana",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "South Korea",
+      "ne_adm0_a3": "KOR",
+      "ne_sov_a3": "KOR",
+      "ne_gu_a3": "KOR",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "KOR"
+      ],
+      "gadm_match": "KOR",
+      "gadm_file": "gadm41_KOR_0.json",
+      "gadm_country": "SouthKorea",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "North Korea",
+      "ne_adm0_a3": "PRK",
+      "ne_sov_a3": "PRK",
+      "ne_gu_a3": "PRK",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "PRK"
+      ],
+      "gadm_match": "PRK",
+      "gadm_file": "gadm41_PRK_0.json",
+      "gadm_country": "NorthKorea",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Morocco",
+      "ne_adm0_a3": "MAR",
+      "ne_sov_a3": "MAR",
+      "ne_gu_a3": "MAR",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "MAR"
+      ],
+      "gadm_match": "MAR",
+      "gadm_file": "gadm41_MAR_0.json",
+      "gadm_country": "Morocco",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "W. Sahara",
+      "ne_adm0_a3": "SAH",
+      "ne_sov_a3": "SAH",
+      "ne_gu_a3": "SAH",
+      "ne_type": "Indeterminate",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "SAH",
+        "B28",
+        "ESH"
+      ],
+      "gadm_match": "ESH",
+      "gadm_file": "gadm41_ESH_0.json",
+      "gadm_country": "WesternSahara",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Costa Rica",
+      "ne_adm0_a3": "CRI",
+      "ne_sov_a3": "CRI",
+      "ne_gu_a3": "CRI",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "CRI"
+      ],
+      "gadm_match": "CRI",
+      "gadm_file": "gadm41_CRI_0.json",
+      "gadm_country": "CostaRica",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Nicaragua",
+      "ne_adm0_a3": "NIC",
+      "ne_sov_a3": "NIC",
+      "ne_gu_a3": "NIC",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "NIC"
+      ],
+      "gadm_match": "NIC",
+      "gadm_file": "gadm41_NIC_0.json",
+      "gadm_country": "Nicaragua",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Congo",
+      "ne_adm0_a3": "COG",
+      "ne_sov_a3": "COG",
+      "ne_gu_a3": "COG",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "COG"
+      ],
+      "gadm_match": "COG",
+      "gadm_file": "gadm41_COG_0.json",
+      "gadm_country": "RepublicoftheCongo",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Dem. Rep. Congo",
+      "ne_adm0_a3": "COD",
+      "ne_sov_a3": "COD",
+      "ne_gu_a3": "COD",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "COD",
+        "ZAR"
+      ],
+      "gadm_match": "COD",
+      "gadm_file": "gadm41_COD_0.json",
+      "gadm_country": "DemocraticRepublicoftheCongo",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Bhutan",
+      "ne_adm0_a3": "BTN",
+      "ne_sov_a3": "BTN",
+      "ne_gu_a3": "BTN",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "BTN"
+      ],
+      "gadm_match": "BTN",
+      "gadm_file": "gadm41_BTN_0.json",
+      "gadm_country": "Bhutan",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Ukraine",
+      "ne_adm0_a3": "UKR",
+      "ne_sov_a3": "UKR",
+      "ne_gu_a3": "UKR",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "UKR"
+      ],
+      "gadm_match": "UKR",
+      "gadm_file": "gadm41_UKR_0.json",
+      "gadm_country": "Ukraine",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Belarus",
+      "ne_adm0_a3": "BLR",
+      "ne_sov_a3": "BLR",
+      "ne_gu_a3": "BLR",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "BLR"
+      ],
+      "gadm_match": "BLR",
+      "gadm_file": "gadm41_BLR_0.json",
+      "gadm_country": "Belarus",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Namibia",
+      "ne_adm0_a3": "NAM",
+      "ne_sov_a3": "NAM",
+      "ne_gu_a3": "NAM",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "NAM"
+      ],
+      "gadm_match": "NAM",
+      "gadm_file": "gadm41_NAM_0.json",
+      "gadm_country": "Namibia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "South Africa",
+      "ne_adm0_a3": "ZAF",
+      "ne_sov_a3": "ZAF",
+      "ne_gu_a3": "ZAF",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "ZAF"
+      ],
+      "gadm_match": "ZAF",
+      "gadm_file": "gadm41_ZAF_0.json",
+      "gadm_country": "SouthAfrica",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "St-Martin",
+      "ne_adm0_a3": "MAF",
+      "ne_sov_a3": "FR1",
+      "ne_gu_a3": "MAF",
+      "ne_type": "Dependency",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "MAF"
+      ],
+      "gadm_match": "MAF",
+      "gadm_file": "gadm41_MAF_0.json",
+      "gadm_country": "Saint-Martin",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Sint Maarten",
+      "ne_adm0_a3": "SXM",
+      "ne_sov_a3": "NL1",
+      "ne_gu_a3": "SXM",
+      "ne_type": "Country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "SXM"
+      ],
+      "gadm_match": "SXM",
+      "gadm_file": "gadm41_SXM_0.json",
+      "gadm_country": "SintMaarten",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Oman",
+      "ne_adm0_a3": "OMN",
+      "ne_sov_a3": "OMN",
+      "ne_gu_a3": "OMN",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "OMN"
+      ],
+      "gadm_match": "OMN",
+      "gadm_file": "gadm41_OMN_0.json",
+      "gadm_country": "Oman",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Uzbekistan",
+      "ne_adm0_a3": "UZB",
+      "ne_sov_a3": "UZB",
+      "ne_gu_a3": "UZB",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "UZB"
+      ],
+      "gadm_match": "UZB",
+      "gadm_file": "gadm41_UZB_0.json",
+      "gadm_country": "Uzbekistan",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Kazakhstan",
+      "ne_adm0_a3": "KAZ",
+      "ne_sov_a3": "KA1",
+      "ne_gu_a3": "KAZ",
+      "ne_type": "Sovereignty",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "KAZ"
+      ],
+      "gadm_match": "KAZ",
+      "gadm_file": "gadm41_KAZ_0.json",
+      "gadm_country": "Kazakhstan",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Tajikistan",
+      "ne_adm0_a3": "TJK",
+      "ne_sov_a3": "TJK",
+      "ne_gu_a3": "TJK",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "TJK"
+      ],
+      "gadm_match": "TJK",
+      "gadm_file": "gadm41_TJK_0.json",
+      "gadm_country": "Tajikistan",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Lithuania",
+      "ne_adm0_a3": "LTU",
+      "ne_sov_a3": "LTU",
+      "ne_gu_a3": "LTU",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "LTU"
+      ],
+      "gadm_match": "LTU",
+      "gadm_file": "gadm41_LTU_0.json",
+      "gadm_country": "Lithuania",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Brazil",
+      "ne_adm0_a3": "BRA",
+      "ne_sov_a3": "BRA",
+      "ne_gu_a3": "BRA",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "BRA"
+      ],
+      "gadm_match": "BRA",
+      "gadm_file": "gadm41_BRA_0.json",
+      "gadm_country": "Brazil",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Uruguay",
+      "ne_adm0_a3": "URY",
+      "ne_sov_a3": "URY",
+      "ne_gu_a3": "URY",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "URY"
+      ],
+      "gadm_match": "URY",
+      "gadm_file": "gadm41_URY_0.json",
+      "gadm_country": "Uruguay",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Mongolia",
+      "ne_adm0_a3": "MNG",
+      "ne_sov_a3": "MNG",
+      "ne_gu_a3": "MNG",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "MNG"
+      ],
+      "gadm_match": "MNG",
+      "gadm_file": "gadm41_MNG_0.json",
+      "gadm_country": "Mongolia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Russia",
+      "ne_adm0_a3": "RUS",
+      "ne_sov_a3": "RUS",
+      "ne_gu_a3": "RUS",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "RUS"
+      ],
+      "gadm_match": "RUS",
+      "gadm_file": "gadm41_RUS_0.json",
+      "gadm_country": "Russia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Czechia",
+      "ne_adm0_a3": "CZE",
+      "ne_sov_a3": "CZE",
+      "ne_gu_a3": "CZE",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "CZE"
+      ],
+      "gadm_match": "CZE",
+      "gadm_file": "gadm41_CZE_0.json",
+      "gadm_country": "Czechia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Germany",
+      "ne_adm0_a3": "DEU",
+      "ne_sov_a3": "DEU",
+      "ne_gu_a3": "DEU",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "DEU"
+      ],
+      "gadm_match": "DEU",
+      "gadm_file": "gadm41_DEU_0.json",
+      "gadm_country": "Germany",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Estonia",
+      "ne_adm0_a3": "EST",
+      "ne_sov_a3": "EST",
+      "ne_gu_a3": "EST",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "EST"
+      ],
+      "gadm_match": "EST",
+      "gadm_file": "gadm41_EST_0.json",
+      "gadm_country": "Estonia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Latvia",
+      "ne_adm0_a3": "LVA",
+      "ne_sov_a3": "LVA",
+      "ne_gu_a3": "LVA",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "LVA"
+      ],
+      "gadm_match": "LVA",
+      "gadm_file": "gadm41_LVA_0.json",
+      "gadm_country": "Latvia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Norway",
+      "ne_adm0_a3": "NOR",
+      "ne_sov_a3": "NOR",
+      "ne_gu_a3": "NOR",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "NOR"
+      ],
+      "gadm_match": "NOR",
+      "gadm_file": "gadm41_NOR_0.json",
+      "gadm_country": "Norway",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Sweden",
+      "ne_adm0_a3": "SWE",
+      "ne_sov_a3": "SWE",
+      "ne_gu_a3": "SWE",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "SWE"
+      ],
+      "gadm_match": "SWE",
+      "gadm_file": "gadm41_SWE_0.json",
+      "gadm_country": "Sweden",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Finland",
+      "ne_adm0_a3": "FIN",
+      "ne_sov_a3": "FI1",
+      "ne_gu_a3": "FIN",
+      "ne_type": "Country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "FIN"
+      ],
+      "gadm_match": "FIN",
+      "gadm_file": "gadm41_FIN_0.json",
+      "gadm_country": "Finland",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Vietnam",
+      "ne_adm0_a3": "VNM",
+      "ne_sov_a3": "VNM",
+      "ne_gu_a3": "VNM",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "VNM"
+      ],
+      "gadm_match": "VNM",
+      "gadm_file": "gadm41_VNM_0.json",
+      "gadm_country": "Vietnam",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Cambodia",
+      "ne_adm0_a3": "KHM",
+      "ne_sov_a3": "KHM",
+      "ne_gu_a3": "KHM",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "KHM"
+      ],
+      "gadm_match": "KHM",
+      "gadm_file": "gadm41_KHM_0.json",
+      "gadm_country": "Cambodia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Luxembourg",
+      "ne_adm0_a3": "LUX",
+      "ne_sov_a3": "LUX",
+      "ne_gu_a3": "LUX",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "LUX"
+      ],
+      "gadm_match": "LUX",
+      "gadm_file": "gadm41_LUX_0.json",
+      "gadm_country": "Luxembourg",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "United Arab Emirates",
+      "ne_adm0_a3": "ARE",
+      "ne_sov_a3": "ARE",
+      "ne_gu_a3": "ARE",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "ARE"
+      ],
+      "gadm_match": "ARE",
+      "gadm_file": "gadm41_ARE_0.json",
+      "gadm_country": "UnitedArabEmirates",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Belgium",
+      "ne_adm0_a3": "BEL",
+      "ne_sov_a3": "BEL",
+      "ne_gu_a3": "BEL",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "BEL"
+      ],
+      "gadm_match": "BEL",
+      "gadm_file": "gadm41_BEL_0.json",
+      "gadm_country": "Belgium",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Georgia",
+      "ne_adm0_a3": "GEO",
+      "ne_sov_a3": "GEO",
+      "ne_gu_a3": "GEO",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "GEO"
+      ],
+      "gadm_match": "GEO",
+      "gadm_file": "gadm41_GEO_0.json",
+      "gadm_country": "Georgia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "North Macedonia",
+      "ne_adm0_a3": "MKD",
+      "ne_sov_a3": "MKD",
+      "ne_gu_a3": "MKD",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "MKD"
+      ],
+      "gadm_match": "MKD",
+      "gadm_file": "gadm41_MKD_0.json",
+      "gadm_country": "NorthMacedonia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Albania",
+      "ne_adm0_a3": "ALB",
+      "ne_sov_a3": "ALB",
+      "ne_gu_a3": "ALB",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "ALB"
+      ],
+      "gadm_match": "ALB",
+      "gadm_file": "gadm41_ALB_0.json",
+      "gadm_country": "Albania",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Azerbaijan",
+      "ne_adm0_a3": "AZE",
+      "ne_sov_a3": "AZE",
+      "ne_gu_a3": "AZE",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "AZE"
+      ],
+      "gadm_match": "AZE",
+      "gadm_file": "gadm41_AZE_0.json",
+      "gadm_country": "Azerbaijan",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Kosovo",
+      "ne_adm0_a3": "KOS",
+      "ne_sov_a3": "KOS",
+      "ne_gu_a3": "KOS",
+      "ne_type": "Disputed",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "KOS",
+        "SRB",
+        "KSV"
+      ],
+      "gadm_match": "SRB",
+      "gadm_file": "gadm41_SRB_0.json",
+      "gadm_country": "Serbia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Turkey",
+      "ne_adm0_a3": "TUR",
+      "ne_sov_a3": "TUR",
+      "ne_gu_a3": "TUR",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "TUR"
+      ],
+      "gadm_match": "TUR",
+      "gadm_file": "gadm41_TUR_0.json",
+      "gadm_country": "Turkey",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Spain",
+      "ne_adm0_a3": "ESP",
+      "ne_sov_a3": "ESP",
+      "ne_gu_a3": "ESP",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "ESP"
+      ],
+      "gadm_match": "ESP",
+      "gadm_file": "gadm41_ESP_0.json",
+      "gadm_country": "Spain",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Laos",
+      "ne_adm0_a3": "LAO",
+      "ne_sov_a3": "LAO",
+      "ne_gu_a3": "LAO",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "LAO"
+      ],
+      "gadm_match": "LAO",
+      "gadm_file": "gadm41_LAO_0.json",
+      "gadm_country": "Laos",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Kyrgyzstan",
+      "ne_adm0_a3": "KGZ",
+      "ne_sov_a3": "KGZ",
+      "ne_gu_a3": "KGZ",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "KGZ"
+      ],
+      "gadm_match": "KGZ",
+      "gadm_file": "gadm41_KGZ_0.json",
+      "gadm_country": "Kyrgyzstan",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Armenia",
+      "ne_adm0_a3": "ARM",
+      "ne_sov_a3": "ARM",
+      "ne_gu_a3": "ARM",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "ARM"
+      ],
+      "gadm_match": "ARM",
+      "gadm_file": "gadm41_ARM_0.json",
+      "gadm_country": "Armenia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Denmark",
+      "ne_adm0_a3": "DNK",
+      "ne_sov_a3": "DN1",
+      "ne_gu_a3": "DNK",
+      "ne_type": "Country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "DNK"
+      ],
+      "gadm_match": "DNK",
+      "gadm_file": "gadm41_DNK_0.json",
+      "gadm_country": "Denmark",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Libya",
+      "ne_adm0_a3": "LBY",
+      "ne_sov_a3": "LBY",
+      "ne_gu_a3": "LBY",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "LBY"
+      ],
+      "gadm_match": "LBY",
+      "gadm_file": "gadm41_LBY_0.json",
+      "gadm_country": "Libya",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Tunisia",
+      "ne_adm0_a3": "TUN",
+      "ne_sov_a3": "TUN",
+      "ne_gu_a3": "TUN",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "TUN"
+      ],
+      "gadm_match": "TUN",
+      "gadm_file": "gadm41_TUN_0.json",
+      "gadm_country": "Tunisia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Romania",
+      "ne_adm0_a3": "ROU",
+      "ne_sov_a3": "ROU",
+      "ne_gu_a3": "ROU",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "ROU",
+        "ROM"
+      ],
+      "gadm_match": "ROU",
+      "gadm_file": "gadm41_ROU_0.json",
+      "gadm_country": "Romania",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Hungary",
+      "ne_adm0_a3": "HUN",
+      "ne_sov_a3": "HUN",
+      "ne_gu_a3": "HUN",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "HUN"
+      ],
+      "gadm_match": "HUN",
+      "gadm_file": "gadm41_HUN_0.json",
+      "gadm_country": "Hungary",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Slovakia",
+      "ne_adm0_a3": "SVK",
+      "ne_sov_a3": "SVK",
+      "ne_gu_a3": "SVK",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "SVK"
+      ],
+      "gadm_match": "SVK",
+      "gadm_file": "gadm41_SVK_0.json",
+      "gadm_country": "Slovakia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Poland",
+      "ne_adm0_a3": "POL",
+      "ne_sov_a3": "POL",
+      "ne_gu_a3": "POL",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "POL"
+      ],
+      "gadm_match": "POL",
+      "gadm_file": "gadm41_POL_0.json",
+      "gadm_country": "Poland",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Ireland",
+      "ne_adm0_a3": "IRL",
+      "ne_sov_a3": "IRL",
+      "ne_gu_a3": "IRL",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "IRL"
+      ],
+      "gadm_match": "IRL",
+      "gadm_file": "gadm41_IRL_0.json",
+      "gadm_country": "Ireland",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "United Kingdom",
+      "ne_adm0_a3": "GBR",
+      "ne_sov_a3": "GB1",
+      "ne_gu_a3": "GBR",
+      "ne_type": "Country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "GBR"
+      ],
+      "gadm_match": "GBR",
+      "gadm_file": "gadm41_GBR_0.json",
+      "gadm_country": "UnitedKingdom",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Greece",
+      "ne_adm0_a3": "GRC",
+      "ne_sov_a3": "GRC",
+      "ne_gu_a3": "GRC",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "GRC"
+      ],
+      "gadm_match": "GRC",
+      "gadm_file": "gadm41_GRC_0.json",
+      "gadm_country": "Greece",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Zambia",
+      "ne_adm0_a3": "ZMB",
+      "ne_sov_a3": "ZMB",
+      "ne_gu_a3": "ZMB",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "ZMB"
+      ],
+      "gadm_match": "ZMB",
+      "gadm_file": "gadm41_ZMB_0.json",
+      "gadm_country": "Zambia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Sierra Leone",
+      "ne_adm0_a3": "SLE",
+      "ne_sov_a3": "SLE",
+      "ne_gu_a3": "SLE",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "SLE"
+      ],
+      "gadm_match": "SLE",
+      "gadm_file": "gadm41_SLE_0.json",
+      "gadm_country": "SierraLeone",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Guinea",
+      "ne_adm0_a3": "GIN",
+      "ne_sov_a3": "GIN",
+      "ne_gu_a3": "GIN",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "GIN"
+      ],
+      "gadm_match": "GIN",
+      "gadm_file": "gadm41_GIN_0.json",
+      "gadm_country": "Guinea",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Liberia",
+      "ne_adm0_a3": "LBR",
+      "ne_sov_a3": "LBR",
+      "ne_gu_a3": "LBR",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "LBR"
+      ],
+      "gadm_match": "LBR",
+      "gadm_file": "gadm41_LBR_0.json",
+      "gadm_country": "Liberia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Central African Rep.",
+      "ne_adm0_a3": "CAF",
+      "ne_sov_a3": "CAF",
+      "ne_gu_a3": "CAF",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "CAF"
+      ],
+      "gadm_match": "CAF",
+      "gadm_file": "gadm41_CAF_0.json",
+      "gadm_country": "CentralAfricanRepublic",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Sudan",
+      "ne_adm0_a3": "SDN",
+      "ne_sov_a3": "SDN",
+      "ne_gu_a3": "SDN",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "SDN",
+        "SDZ"
+      ],
+      "gadm_match": "SDN",
+      "gadm_file": "gadm41_SDN_0.json",
+      "gadm_country": "Sudan",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Djibouti",
+      "ne_adm0_a3": "DJI",
+      "ne_sov_a3": "DJI",
+      "ne_gu_a3": "DJI",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "DJI"
+      ],
+      "gadm_match": "DJI",
+      "gadm_file": "gadm41_DJI_0.json",
+      "gadm_country": "Djibouti",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Eritrea",
+      "ne_adm0_a3": "ERI",
+      "ne_sov_a3": "ERI",
+      "ne_gu_a3": "ERI",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "ERI"
+      ],
+      "gadm_match": "ERI",
+      "gadm_file": "gadm41_ERI_0.json",
+      "gadm_country": "Eritrea",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Austria",
+      "ne_adm0_a3": "AUT",
+      "ne_sov_a3": "AUT",
+      "ne_gu_a3": "AUT",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "AUT"
+      ],
+      "gadm_match": "AUT",
+      "gadm_file": "gadm41_AUT_0.json",
+      "gadm_country": "Austria",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Iraq",
+      "ne_adm0_a3": "IRQ",
+      "ne_sov_a3": "IRQ",
+      "ne_gu_a3": "IRQ",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "IRQ"
+      ],
+      "gadm_match": "IRQ",
+      "gadm_file": "gadm41_IRQ_0.json",
+      "gadm_country": "Iraq",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Italy",
+      "ne_adm0_a3": "ITA",
+      "ne_sov_a3": "ITA",
+      "ne_gu_a3": "ITA",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "ITA"
+      ],
+      "gadm_match": "ITA",
+      "gadm_file": "gadm41_ITA_0.json",
+      "gadm_country": "Italy",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Switzerland",
+      "ne_adm0_a3": "CHE",
+      "ne_sov_a3": "CHE",
+      "ne_gu_a3": "CHE",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "CHE"
+      ],
+      "gadm_match": "CHE",
+      "gadm_file": "gadm41_CHE_0.json",
+      "gadm_country": "Switzerland",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Iran",
+      "ne_adm0_a3": "IRN",
+      "ne_sov_a3": "IRN",
+      "ne_gu_a3": "IRN",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "IRN"
+      ],
+      "gadm_match": "IRN",
+      "gadm_file": "gadm41_IRN_0.json",
+      "gadm_country": "Iran",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Netherlands",
+      "ne_adm0_a3": "NLD",
+      "ne_sov_a3": "NL1",
+      "ne_gu_a3": "NLD",
+      "ne_type": "Country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "NLD"
+      ],
+      "gadm_match": "NLD",
+      "gadm_file": "gadm41_NLD_0.json",
+      "gadm_country": "Netherlands",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Liechtenstein",
+      "ne_adm0_a3": "LIE",
+      "ne_sov_a3": "LIE",
+      "ne_gu_a3": "LIE",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "LIE"
+      ],
+      "gadm_match": "LIE",
+      "gadm_file": "gadm41_LIE_0.json",
+      "gadm_country": "Liechtenstein",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Côte d'Ivoire",
+      "ne_adm0_a3": "CIV",
+      "ne_sov_a3": "CIV",
+      "ne_gu_a3": "CIV",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "CIV"
+      ],
+      "gadm_match": "CIV",
+      "gadm_file": "gadm41_CIV_0.json",
+      "gadm_country": "Côted'Ivoire",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Serbia",
+      "ne_adm0_a3": "SRB",
+      "ne_sov_a3": "SRB",
+      "ne_gu_a3": "SRB",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "SRB"
+      ],
+      "gadm_match": "SRB",
+      "gadm_file": "gadm41_SRB_0.json",
+      "gadm_country": "Serbia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Mali",
+      "ne_adm0_a3": "MLI",
+      "ne_sov_a3": "MLI",
+      "ne_gu_a3": "MLI",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "MLI"
+      ],
+      "gadm_match": "MLI",
+      "gadm_file": "gadm41_MLI_0.json",
+      "gadm_country": "Mali",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Senegal",
+      "ne_adm0_a3": "SEN",
+      "ne_sov_a3": "SEN",
+      "ne_gu_a3": "SEN",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "SEN"
+      ],
+      "gadm_match": "SEN",
+      "gadm_file": "gadm41_SEN_0.json",
+      "gadm_country": "Senegal",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Nigeria",
+      "ne_adm0_a3": "NGA",
+      "ne_sov_a3": "NGA",
+      "ne_gu_a3": "NGA",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "NGA"
+      ],
+      "gadm_match": "NGA",
+      "gadm_file": "gadm41_NGA_0.json",
+      "gadm_country": "Nigeria",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Benin",
+      "ne_adm0_a3": "BEN",
+      "ne_sov_a3": "BEN",
+      "ne_gu_a3": "BEN",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "BEN"
+      ],
+      "gadm_match": "BEN",
+      "gadm_file": "gadm41_BEN_0.json",
+      "gadm_country": "Benin",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Angola",
+      "ne_adm0_a3": "AGO",
+      "ne_sov_a3": "AGO",
+      "ne_gu_a3": "AGO",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "AGO"
+      ],
+      "gadm_match": "AGO",
+      "gadm_file": "gadm41_AGO_0.json",
+      "gadm_country": "Angola",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Croatia",
+      "ne_adm0_a3": "HRV",
+      "ne_sov_a3": "HRV",
+      "ne_gu_a3": "HRV",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "HRV"
+      ],
+      "gadm_match": "HRV",
+      "gadm_file": "gadm41_HRV_0.json",
+      "gadm_country": "Croatia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Slovenia",
+      "ne_adm0_a3": "SVN",
+      "ne_sov_a3": "SVN",
+      "ne_gu_a3": "SVN",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "SVN"
+      ],
+      "gadm_match": "SVN",
+      "gadm_file": "gadm41_SVN_0.json",
+      "gadm_country": "Slovenia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Qatar",
+      "ne_adm0_a3": "QAT",
+      "ne_sov_a3": "QAT",
+      "ne_gu_a3": "QAT",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "QAT"
+      ],
+      "gadm_match": "QAT",
+      "gadm_file": "gadm41_QAT_0.json",
+      "gadm_country": "Qatar",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Saudi Arabia",
+      "ne_adm0_a3": "SAU",
+      "ne_sov_a3": "SAU",
+      "ne_gu_a3": "SAU",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "SAU"
+      ],
+      "gadm_match": "SAU",
+      "gadm_file": "gadm41_SAU_0.json",
+      "gadm_country": "SaudiArabia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Botswana",
+      "ne_adm0_a3": "BWA",
+      "ne_sov_a3": "BWA",
+      "ne_gu_a3": "BWA",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "BWA"
+      ],
+      "gadm_match": "BWA",
+      "gadm_file": "gadm41_BWA_0.json",
+      "gadm_country": "Botswana",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Zimbabwe",
+      "ne_adm0_a3": "ZWE",
+      "ne_sov_a3": "ZWE",
+      "ne_gu_a3": "ZWE",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "ZWE"
+      ],
+      "gadm_match": "ZWE",
+      "gadm_file": "gadm41_ZWE_0.json",
+      "gadm_country": "Zimbabwe",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Pakistan",
+      "ne_adm0_a3": "PAK",
+      "ne_sov_a3": "PAK",
+      "ne_gu_a3": "PAK",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "PAK"
+      ],
+      "gadm_match": "PAK",
+      "gadm_file": "gadm41_PAK_0.json",
+      "gadm_country": "Pakistan",
+      "gadm_features": 2,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Bulgaria",
+      "ne_adm0_a3": "BGR",
+      "ne_sov_a3": "BGR",
+      "ne_gu_a3": "BGR",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "BGR"
+      ],
+      "gadm_match": "BGR",
+      "gadm_file": "gadm41_BGR_0.json",
+      "gadm_country": "Bulgaria",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Thailand",
+      "ne_adm0_a3": "THA",
+      "ne_sov_a3": "THA",
+      "ne_gu_a3": "THA",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "THA"
+      ],
+      "gadm_match": "THA",
+      "gadm_file": "gadm41_THA_0.json",
+      "gadm_country": "Thailand",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "San Marino",
+      "ne_adm0_a3": "SMR",
+      "ne_sov_a3": "SMR",
+      "ne_gu_a3": "SMR",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "SMR"
+      ],
+      "gadm_match": "SMR",
+      "gadm_file": "gadm41_SMR_0.json",
+      "gadm_country": "SanMarino",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Haiti",
+      "ne_adm0_a3": "HTI",
+      "ne_sov_a3": "HTI",
+      "ne_gu_a3": "HTI",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "HTI"
+      ],
+      "gadm_match": "HTI",
+      "gadm_file": "gadm41_HTI_0.json",
+      "gadm_country": "Haiti",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Dominican Rep.",
+      "ne_adm0_a3": "DOM",
+      "ne_sov_a3": "DOM",
+      "ne_gu_a3": "DOM",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "DOM"
+      ],
+      "gadm_match": "DOM",
+      "gadm_file": "gadm41_DOM_0.json",
+      "gadm_country": "DominicanRepublic",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Chad",
+      "ne_adm0_a3": "TCD",
+      "ne_sov_a3": "TCD",
+      "ne_gu_a3": "TCD",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "TCD"
+      ],
+      "gadm_match": "TCD",
+      "gadm_file": "gadm41_TCD_0.json",
+      "gadm_country": "Chad",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Kuwait",
+      "ne_adm0_a3": "KWT",
+      "ne_sov_a3": "KWT",
+      "ne_gu_a3": "KWT",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "KWT"
+      ],
+      "gadm_match": "KWT",
+      "gadm_file": "gadm41_KWT_0.json",
+      "gadm_country": "Kuwait",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "El Salvador",
+      "ne_adm0_a3": "SLV",
+      "ne_sov_a3": "SLV",
+      "ne_gu_a3": "SLV",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "SLV"
+      ],
+      "gadm_match": "SLV",
+      "gadm_file": "gadm41_SLV_0.json",
+      "gadm_country": "ElSalvador",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Guatemala",
+      "ne_adm0_a3": "GTM",
+      "ne_sov_a3": "GTM",
+      "ne_gu_a3": "GTM",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "GTM"
+      ],
+      "gadm_match": "GTM",
+      "gadm_file": "gadm41_GTM_0.json",
+      "gadm_country": "Guatemala",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Timor-Leste",
+      "ne_adm0_a3": "TLS",
+      "ne_sov_a3": "TLS",
+      "ne_gu_a3": "TLS",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "TLS",
+        "TMP"
+      ],
+      "gadm_match": "TLS",
+      "gadm_file": "gadm41_TLS_0.json",
+      "gadm_country": "Timor-Leste",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Brunei",
+      "ne_adm0_a3": "BRN",
+      "ne_sov_a3": "BRN",
+      "ne_gu_a3": "BRN",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "BRN"
+      ],
+      "gadm_match": "BRN",
+      "gadm_file": "gadm41_BRN_0.json",
+      "gadm_country": "Brunei",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Monaco",
+      "ne_adm0_a3": "MCO",
+      "ne_sov_a3": "MCO",
+      "ne_gu_a3": "MCO",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "MCO"
+      ],
+      "gadm_match": "MCO",
+      "gadm_file": "gadm41_MCO_0.json",
+      "gadm_country": "Monaco",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Algeria",
+      "ne_adm0_a3": "DZA",
+      "ne_sov_a3": "DZA",
+      "ne_gu_a3": "DZA",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "DZA"
+      ],
+      "gadm_match": "DZA",
+      "gadm_file": "gadm41_DZA_0.json",
+      "gadm_country": "Algeria",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Mozambique",
+      "ne_adm0_a3": "MOZ",
+      "ne_sov_a3": "MOZ",
+      "ne_gu_a3": "MOZ",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "MOZ"
+      ],
+      "gadm_match": "MOZ",
+      "gadm_file": "gadm41_MOZ_0.json",
+      "gadm_country": "Mozambique",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "eSwatini",
+      "ne_adm0_a3": "SWZ",
+      "ne_sov_a3": "SWZ",
+      "ne_gu_a3": "SWZ",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "SWZ"
+      ],
+      "gadm_match": "SWZ",
+      "gadm_file": "gadm41_SWZ_0.json",
+      "gadm_country": "Swaziland",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Burundi",
+      "ne_adm0_a3": "BDI",
+      "ne_sov_a3": "BDI",
+      "ne_gu_a3": "BDI",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "BDI"
+      ],
+      "gadm_match": "BDI",
+      "gadm_file": "gadm41_BDI_0.json",
+      "gadm_country": "Burundi",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Rwanda",
+      "ne_adm0_a3": "RWA",
+      "ne_sov_a3": "RWA",
+      "ne_gu_a3": "RWA",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "RWA"
+      ],
+      "gadm_match": "RWA",
+      "gadm_file": "gadm41_RWA_0.json",
+      "gadm_country": "Rwanda",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Myanmar",
+      "ne_adm0_a3": "MMR",
+      "ne_sov_a3": "MMR",
+      "ne_gu_a3": "MMR",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "MMR"
+      ],
+      "gadm_match": "MMR",
+      "gadm_file": "gadm41_MMR_0.json",
+      "gadm_country": "Myanmar",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Bangladesh",
+      "ne_adm0_a3": "BGD",
+      "ne_sov_a3": "BGD",
+      "ne_gu_a3": "BGD",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "BGD"
+      ],
+      "gadm_match": "BGD",
+      "gadm_file": "gadm41_BGD_0.json",
+      "gadm_country": "Bangladesh",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Andorra",
+      "ne_adm0_a3": "AND",
+      "ne_sov_a3": "AND",
+      "ne_gu_a3": "AND",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "AND",
+        "ADO"
+      ],
+      "gadm_match": "AND",
+      "gadm_file": "gadm41_AND_0.json",
+      "gadm_country": "Andorra",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Afghanistan",
+      "ne_adm0_a3": "AFG",
+      "ne_sov_a3": "AFG",
+      "ne_gu_a3": "AFG",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "AFG"
+      ],
+      "gadm_match": "AFG",
+      "gadm_file": "gadm41_AFG_0.json",
+      "gadm_country": "Afghanistan",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Montenegro",
+      "ne_adm0_a3": "MNE",
+      "ne_sov_a3": "MNE",
+      "ne_gu_a3": "MNE",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "MNE"
+      ],
+      "gadm_match": "MNE",
+      "gadm_file": "gadm41_MNE_0.json",
+      "gadm_country": "Montenegro",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Bosnia and Herz.",
+      "ne_adm0_a3": "BIH",
+      "ne_sov_a3": "BIH",
+      "ne_gu_a3": "BIH",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "BIH"
+      ],
+      "gadm_match": "BIH",
+      "gadm_file": "gadm41_BIH_0.json",
+      "gadm_country": "BosniaandHerzegovina",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Uganda",
+      "ne_adm0_a3": "UGA",
+      "ne_sov_a3": "UGA",
+      "ne_gu_a3": "UGA",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "UGA"
+      ],
+      "gadm_match": "UGA",
+      "gadm_file": "gadm41_UGA_0.json",
+      "gadm_country": "Uganda",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "USNB Guantanamo Bay",
+      "ne_adm0_a3": "USG",
+      "ne_sov_a3": "CU1",
+      "ne_gu_a3": "USG",
+      "ne_type": "Lease",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "USG",
+        "B50"
+      ],
+      "gadm_match": null,
+      "gadm_file": null,
+      "gadm_country": null,
+      "gadm_features": null,
+      "status": "NO_GADM"
+    },
+    {
+      "ne_name": "Cuba",
+      "ne_adm0_a3": "CUB",
+      "ne_sov_a3": "CU1",
+      "ne_gu_a3": "CUB",
+      "ne_type": "Sovereignty",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "CUB"
+      ],
+      "gadm_match": "CUB",
+      "gadm_file": "gadm41_CUB_0.json",
+      "gadm_country": "Cuba",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Honduras",
+      "ne_adm0_a3": "HND",
+      "ne_sov_a3": "HND",
+      "ne_gu_a3": "HND",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "HND"
+      ],
+      "gadm_match": "HND",
+      "gadm_file": "gadm41_HND_0.json",
+      "gadm_country": "Honduras",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Ecuador",
+      "ne_adm0_a3": "ECU",
+      "ne_sov_a3": "ECU",
+      "ne_gu_a3": "ECU",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "ECU"
+      ],
+      "gadm_match": "ECU",
+      "gadm_file": "gadm41_ECU_0.json",
+      "gadm_country": "Ecuador",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Colombia",
+      "ne_adm0_a3": "COL",
+      "ne_sov_a3": "COL",
+      "ne_gu_a3": "COL",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "COL"
+      ],
+      "gadm_match": "COL",
+      "gadm_file": "gadm41_COL_0.json",
+      "gadm_country": "Colombia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Paraguay",
+      "ne_adm0_a3": "PRY",
+      "ne_sov_a3": "PRY",
+      "ne_gu_a3": "PRY",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "PRY"
+      ],
+      "gadm_match": "PRY",
+      "gadm_file": "gadm41_PRY_0.json",
+      "gadm_country": "Paraguay",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Brazilian I.",
+      "ne_adm0_a3": "BRI",
+      "ne_sov_a3": "BRI",
+      "ne_gu_a3": "BRI",
+      "ne_type": "Indeterminate",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "BRI",
+        "B85",
+        "BRA"
+      ],
+      "gadm_match": "BRA",
+      "gadm_file": "gadm41_BRA_0.json",
+      "gadm_country": "Brazil",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Portugal",
+      "ne_adm0_a3": "PRT",
+      "ne_sov_a3": "PRT",
+      "ne_gu_a3": "PRT",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "PRT",
+        "PR1"
+      ],
+      "gadm_match": "PRT",
+      "gadm_file": "gadm41_PRT_0.json",
+      "gadm_country": "Portugal",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Moldova",
+      "ne_adm0_a3": "MDA",
+      "ne_sov_a3": "MDA",
+      "ne_gu_a3": "MDA",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "MDA"
+      ],
+      "gadm_match": "MDA",
+      "gadm_file": "gadm41_MDA_0.json",
+      "gadm_country": "Moldova",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Turkmenistan",
+      "ne_adm0_a3": "TKM",
+      "ne_sov_a3": "TKM",
+      "ne_gu_a3": "TKM",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "TKM"
+      ],
+      "gadm_match": "TKM",
+      "gadm_file": "gadm41_TKM_0.json",
+      "gadm_country": "Turkmenistan",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Jordan",
+      "ne_adm0_a3": "JOR",
+      "ne_sov_a3": "JOR",
+      "ne_gu_a3": "JOR",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "JOR"
+      ],
+      "gadm_match": "JOR",
+      "gadm_file": "gadm41_JOR_0.json",
+      "gadm_country": "Jordan",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Nepal",
+      "ne_adm0_a3": "NPL",
+      "ne_sov_a3": "NPL",
+      "ne_gu_a3": "NPL",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "NPL"
+      ],
+      "gadm_match": "NPL",
+      "gadm_file": "gadm41_NPL_0.json",
+      "gadm_country": "Nepal",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Lesotho",
+      "ne_adm0_a3": "LSO",
+      "ne_sov_a3": "LSO",
+      "ne_gu_a3": "LSO",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "LSO"
+      ],
+      "gadm_match": "LSO",
+      "gadm_file": "gadm41_LSO_0.json",
+      "gadm_country": "Lesotho",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Cameroon",
+      "ne_adm0_a3": "CMR",
+      "ne_sov_a3": "CMR",
+      "ne_gu_a3": "CMR",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "CMR"
+      ],
+      "gadm_match": "CMR",
+      "gadm_file": "gadm41_CMR_0.json",
+      "gadm_country": "Cameroon",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Gabon",
+      "ne_adm0_a3": "GAB",
+      "ne_sov_a3": "GAB",
+      "ne_gu_a3": "GAB",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "GAB"
+      ],
+      "gadm_match": "GAB",
+      "gadm_file": "gadm41_GAB_0.json",
+      "gadm_country": "Gabon",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Niger",
+      "ne_adm0_a3": "NER",
+      "ne_sov_a3": "NER",
+      "ne_gu_a3": "NER",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "NER"
+      ],
+      "gadm_match": "NER",
+      "gadm_file": "gadm41_NER_0.json",
+      "gadm_country": "Niger",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Burkina Faso",
+      "ne_adm0_a3": "BFA",
+      "ne_sov_a3": "BFA",
+      "ne_gu_a3": "BFA",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "BFA"
+      ],
+      "gadm_match": "BFA",
+      "gadm_file": "gadm41_BFA_0.json",
+      "gadm_country": "BurkinaFaso",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Togo",
+      "ne_adm0_a3": "TGO",
+      "ne_sov_a3": "TGO",
+      "ne_gu_a3": "TGO",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "TGO"
+      ],
+      "gadm_match": "TGO",
+      "gadm_file": "gadm41_TGO_0.json",
+      "gadm_country": "Togo",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Ghana",
+      "ne_adm0_a3": "GHA",
+      "ne_sov_a3": "GHA",
+      "ne_gu_a3": "GHA",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "GHA"
+      ],
+      "gadm_match": "GHA",
+      "gadm_file": "gadm41_GHA_0.json",
+      "gadm_country": "Ghana",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Guinea-Bissau",
+      "ne_adm0_a3": "GNB",
+      "ne_sov_a3": "GNB",
+      "ne_gu_a3": "GNB",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "GNB"
+      ],
+      "gadm_match": "GNB",
+      "gadm_file": "gadm41_GNB_0.json",
+      "gadm_country": "Guinea-Bissau",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Gibraltar",
+      "ne_adm0_a3": "GIB",
+      "ne_sov_a3": "GB1",
+      "ne_gu_a3": "GIB",
+      "ne_type": "Disputed",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "GIB",
+        "B55"
+      ],
+      "gadm_match": "GIB",
+      "gadm_file": "gadm41_GIB_0.json",
+      "gadm_country": "Gibraltar",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "United States of America",
+      "ne_adm0_a3": "USA",
+      "ne_sov_a3": "US1",
+      "ne_gu_a3": "USA",
+      "ne_type": "Country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "USA"
+      ],
+      "gadm_match": "USA",
+      "gadm_file": "gadm41_USA_0.json",
+      "gadm_country": "UnitedStates",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Canada",
+      "ne_adm0_a3": "CAN",
+      "ne_sov_a3": "CAN",
+      "ne_gu_a3": "CAN",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "CAN"
+      ],
+      "gadm_match": "CAN",
+      "gadm_file": "gadm41_CAN_0.json",
+      "gadm_country": "Canada",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Mexico",
+      "ne_adm0_a3": "MEX",
+      "ne_sov_a3": "MEX",
+      "ne_gu_a3": "MEX",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "MEX"
+      ],
+      "gadm_match": "MEX",
+      "gadm_file": "gadm41_MEX_0.json",
+      "gadm_country": "México",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Belize",
+      "ne_adm0_a3": "BLZ",
+      "ne_sov_a3": "BLZ",
+      "ne_gu_a3": "BLZ",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "BLZ"
+      ],
+      "gadm_match": "BLZ",
+      "gadm_file": "gadm41_BLZ_0.json",
+      "gadm_country": "Belize",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Panama",
+      "ne_adm0_a3": "PAN",
+      "ne_sov_a3": "PAN",
+      "ne_gu_a3": "PAN",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "PAN"
+      ],
+      "gadm_match": "PAN",
+      "gadm_file": "gadm41_PAN_0.json",
+      "gadm_country": "Panama",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Venezuela",
+      "ne_adm0_a3": "VEN",
+      "ne_sov_a3": "VEN",
+      "ne_gu_a3": "VEN",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "VEN"
+      ],
+      "gadm_match": "VEN",
+      "gadm_file": "gadm41_VEN_0.json",
+      "gadm_country": "Venezuela",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Papua New Guinea",
+      "ne_adm0_a3": "PNG",
+      "ne_sov_a3": "PNG",
+      "ne_gu_a3": "PNG",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "PNG",
+        "PN1"
+      ],
+      "gadm_match": "PNG",
+      "gadm_file": "gadm41_PNG_0.json",
+      "gadm_country": "PapuaNewGuinea",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Egypt",
+      "ne_adm0_a3": "EGY",
+      "ne_sov_a3": "EGY",
+      "ne_gu_a3": "EGY",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "EGY"
+      ],
+      "gadm_match": "EGY",
+      "gadm_file": "gadm41_EGY_0.json",
+      "gadm_country": "Egypt",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Yemen",
+      "ne_adm0_a3": "YEM",
+      "ne_sov_a3": "YEM",
+      "ne_gu_a3": "YEM",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "YEM"
+      ],
+      "gadm_match": "YEM",
+      "gadm_file": "gadm41_YEM_0.json",
+      "gadm_country": "Yemen",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Mauritania",
+      "ne_adm0_a3": "MRT",
+      "ne_sov_a3": "MRT",
+      "ne_gu_a3": "MRT",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "MRT"
+      ],
+      "gadm_match": "MRT",
+      "gadm_file": "gadm41_MRT_0.json",
+      "gadm_country": "Mauritania",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Eq. Guinea",
+      "ne_adm0_a3": "GNQ",
+      "ne_sov_a3": "GNQ",
+      "ne_gu_a3": "GNQ",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "GNQ"
+      ],
+      "gadm_match": "GNQ",
+      "gadm_file": "gadm41_GNQ_0.json",
+      "gadm_country": "EquatorialGuinea",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Gambia",
+      "ne_adm0_a3": "GMB",
+      "ne_sov_a3": "GMB",
+      "ne_gu_a3": "GMB",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "GMB"
+      ],
+      "gadm_match": "GMB",
+      "gadm_file": "gadm41_GMB_0.json",
+      "gadm_country": "Gambia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Hong Kong",
+      "ne_adm0_a3": "HKG",
+      "ne_sov_a3": "CH1",
+      "ne_gu_a3": "HKG",
+      "ne_type": "Country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "HKG"
+      ],
+      "gadm_match": null,
+      "gadm_file": null,
+      "gadm_country": null,
+      "gadm_features": null,
+      "status": "NO_GADM"
+    },
+    {
+      "ne_name": "Vatican",
+      "ne_adm0_a3": "VAT",
+      "ne_sov_a3": "VAT",
+      "ne_gu_a3": "VAT",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "VAT"
+      ],
+      "gadm_match": "VAT",
+      "gadm_file": "gadm41_VAT_0.json",
+      "gadm_country": "VaticanCity",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "N. Cyprus",
+      "ne_adm0_a3": "CYN",
+      "ne_sov_a3": "CYN",
+      "ne_gu_a3": "CYN",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "CYN",
+        "CYP"
+      ],
+      "gadm_match": "CYP",
+      "gadm_file": "gadm41_CYP_0.json",
+      "gadm_country": "Cyprus",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Cyprus U.N. Buffer Zone",
+      "ne_adm0_a3": "CNM",
+      "ne_sov_a3": "CNM",
+      "ne_gu_a3": "CNM",
+      "ne_type": "Indeterminate",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "CNM",
+        "CYP",
+        "B43"
+      ],
+      "gadm_match": "CYP",
+      "gadm_file": "gadm41_CYP_0.json",
+      "gadm_country": "Cyprus",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Siachen Glacier",
+      "ne_adm0_a3": "KAS",
+      "ne_sov_a3": "KAS",
+      "ne_gu_a3": "KAS",
+      "ne_type": "Indeterminate",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "KAS",
+        "B45"
+      ],
+      "gadm_match": null,
+      "gadm_file": null,
+      "gadm_country": null,
+      "gadm_features": null,
+      "status": "NO_GADM"
+    },
+    {
+      "ne_name": "Baikonur",
+      "ne_adm0_a3": "KAB",
+      "ne_sov_a3": "KA1",
+      "ne_gu_a3": "KAB",
+      "ne_type": "Lease",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "KAB",
+        "KAZ",
+        "B40"
+      ],
+      "gadm_match": "KAZ",
+      "gadm_file": "gadm41_KAZ_0.json",
+      "gadm_country": "Kazakhstan",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Akrotiri",
+      "ne_adm0_a3": "WSB",
+      "ne_sov_a3": "GB1",
+      "ne_gu_a3": "WSB",
+      "ne_type": "Dependency",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "WSB"
+      ],
+      "gadm_match": null,
+      "gadm_file": null,
+      "gadm_country": null,
+      "gadm_features": null,
+      "status": "NO_GADM"
+    },
+    {
+      "ne_name": "Southern Patagonian Ice Field",
+      "ne_adm0_a3": "SPI",
+      "ne_sov_a3": "SPI",
+      "ne_gu_a3": "SPI",
+      "ne_type": "Indeterminate",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "SPI",
+        "B97"
+      ],
+      "gadm_match": null,
+      "gadm_file": null,
+      "gadm_country": null,
+      "gadm_features": null,
+      "status": "NO_GADM"
+    },
+    {
+      "ne_name": "Bir Tawil",
+      "ne_adm0_a3": "BRT",
+      "ne_sov_a3": "BRT",
+      "ne_gu_a3": "BRT",
+      "ne_type": "Indeterminate",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "BRT",
+        "B94"
+      ],
+      "gadm_match": null,
+      "gadm_file": null,
+      "gadm_country": null,
+      "gadm_features": null,
+      "status": "NO_GADM"
+    },
+    {
+      "ne_name": "Antarctica",
+      "ne_adm0_a3": "ATA",
+      "ne_sov_a3": "ATA",
+      "ne_gu_a3": "ATA",
+      "ne_type": "Indeterminate",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "ATA"
+      ],
+      "gadm_match": "ATA",
+      "gadm_file": "gadm41_ATA_0.json",
+      "gadm_country": "Antarctica",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Australia",
+      "ne_adm0_a3": "AUS",
+      "ne_sov_a3": "AU1",
+      "ne_gu_a3": "AUS",
+      "ne_type": "Country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "AUS"
+      ],
+      "gadm_match": "AUS",
+      "gadm_file": "gadm41_AUS_0.json",
+      "gadm_country": "Australia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Greenland",
+      "ne_adm0_a3": "GRL",
+      "ne_sov_a3": "DN1",
+      "ne_gu_a3": "GRL",
+      "ne_type": "Country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "GRL"
+      ],
+      "gadm_match": "GRL",
+      "gadm_file": "gadm41_GRL_0.json",
+      "gadm_country": "Greenland",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Fiji",
+      "ne_adm0_a3": "FJI",
+      "ne_sov_a3": "FJI",
+      "ne_gu_a3": "FJI",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "FJI"
+      ],
+      "gadm_match": "FJI",
+      "gadm_file": "gadm41_FJI_0.json",
+      "gadm_country": "Fiji",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "New Zealand",
+      "ne_adm0_a3": "NZL",
+      "ne_sov_a3": "NZ1",
+      "ne_gu_a3": "NZL",
+      "ne_type": "Country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "NZL"
+      ],
+      "gadm_match": "NZL",
+      "gadm_file": "gadm41_NZL_0.json",
+      "gadm_country": "NewZealand",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "New Caledonia",
+      "ne_adm0_a3": "NCL",
+      "ne_sov_a3": "FR1",
+      "ne_gu_a3": "NCL",
+      "ne_type": "Dependency",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "NCL"
+      ],
+      "gadm_match": "NCL",
+      "gadm_file": "gadm41_NCL_0.json",
+      "gadm_country": "NewCaledonia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Madagascar",
+      "ne_adm0_a3": "MDG",
+      "ne_sov_a3": "MDG",
+      "ne_gu_a3": "MDG",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "MDG"
+      ],
+      "gadm_match": "MDG",
+      "gadm_file": "gadm41_MDG_0.json",
+      "gadm_country": "Madagascar",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Philippines",
+      "ne_adm0_a3": "PHL",
+      "ne_sov_a3": "PHL",
+      "ne_gu_a3": "PHL",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "PHL"
+      ],
+      "gadm_match": "PHL",
+      "gadm_file": "gadm41_PHL_0.json",
+      "gadm_country": "Philippines",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Sri Lanka",
+      "ne_adm0_a3": "LKA",
+      "ne_sov_a3": "LKA",
+      "ne_gu_a3": "LKA",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "LKA"
+      ],
+      "gadm_match": "LKA",
+      "gadm_file": "gadm41_LKA_0.json",
+      "gadm_country": "SriLanka",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Curaçao",
+      "ne_adm0_a3": "CUW",
+      "ne_sov_a3": "NL1",
+      "ne_gu_a3": "CUW",
+      "ne_type": "Country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "CUW"
+      ],
+      "gadm_match": "CUW",
+      "gadm_file": "gadm41_CUW_0.json",
+      "gadm_country": "Curaçao",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Aruba",
+      "ne_adm0_a3": "ABW",
+      "ne_sov_a3": "NL1",
+      "ne_gu_a3": "ABW",
+      "ne_type": "Country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "ABW"
+      ],
+      "gadm_match": "ABW",
+      "gadm_file": "gadm41_ABW_0.json",
+      "gadm_country": "Aruba",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Bahamas",
+      "ne_adm0_a3": "BHS",
+      "ne_sov_a3": "BHS",
+      "ne_gu_a3": "BHS",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "BHS"
+      ],
+      "gadm_match": "BHS",
+      "gadm_file": "gadm41_BHS_0.json",
+      "gadm_country": "Bahamas",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Turks and Caicos Is.",
+      "ne_adm0_a3": "TCA",
+      "ne_sov_a3": "GB1",
+      "ne_gu_a3": "TCA",
+      "ne_type": "Dependency",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "TCA"
+      ],
+      "gadm_match": "TCA",
+      "gadm_file": "gadm41_TCA_0.json",
+      "gadm_country": "TurksandCaicosIslands",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Taiwan",
+      "ne_adm0_a3": "TWN",
+      "ne_sov_a3": "TWN",
+      "ne_gu_a3": "TWN",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "TWN"
+      ],
+      "gadm_match": "TWN",
+      "gadm_file": "gadm41_TWN_0.json",
+      "gadm_country": "Taiwan",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Japan",
+      "ne_adm0_a3": "JPN",
+      "ne_sov_a3": "JPN",
+      "ne_gu_a3": "JPN",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "JPN"
+      ],
+      "gadm_match": "JPN",
+      "gadm_file": "gadm41_JPN_0.json",
+      "gadm_country": "Japan",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "St. Pierre and Miquelon",
+      "ne_adm0_a3": "SPM",
+      "ne_sov_a3": "FR1",
+      "ne_gu_a3": "SPM",
+      "ne_type": "Dependency",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "SPM"
+      ],
+      "gadm_match": "SPM",
+      "gadm_file": "gadm41_SPM_0.json",
+      "gadm_country": "SaintPierreandMiquelon",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Iceland",
+      "ne_adm0_a3": "ISL",
+      "ne_sov_a3": "ISL",
+      "ne_gu_a3": "ISL",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "ISL"
+      ],
+      "gadm_match": "ISL",
+      "gadm_file": "gadm41_ISL_0.json",
+      "gadm_country": "Iceland",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Pitcairn Is.",
+      "ne_adm0_a3": "PCN",
+      "ne_sov_a3": "GB1",
+      "ne_gu_a3": "PCN",
+      "ne_type": "Dependency",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "PCN"
+      ],
+      "gadm_match": "PCN",
+      "gadm_file": "gadm41_PCN_0.json",
+      "gadm_country": "PitcairnIslands",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Fr. Polynesia",
+      "ne_adm0_a3": "PYF",
+      "ne_sov_a3": "FR1",
+      "ne_gu_a3": "PYF",
+      "ne_type": "Dependency",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "PYF"
+      ],
+      "gadm_match": "PYF",
+      "gadm_file": "gadm41_PYF_0.json",
+      "gadm_country": "FrenchPolynesia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Fr. S. Antarctic Lands",
+      "ne_adm0_a3": "ATF",
+      "ne_sov_a3": "FR1",
+      "ne_gu_a3": "ATF",
+      "ne_type": "Dependency",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "ATF"
+      ],
+      "gadm_match": "ATF",
+      "gadm_file": "gadm41_ATF_0.json",
+      "gadm_country": "FrenchSouthernTerritories",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Seychelles",
+      "ne_adm0_a3": "SYC",
+      "ne_sov_a3": "SYC",
+      "ne_gu_a3": "SYC",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "SYC"
+      ],
+      "gadm_match": "SYC",
+      "gadm_file": "gadm41_SYC_0.json",
+      "gadm_country": "Seychelles",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Kiribati",
+      "ne_adm0_a3": "KIR",
+      "ne_sov_a3": "KIR",
+      "ne_gu_a3": "KIR",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "KIR"
+      ],
+      "gadm_match": "KIR",
+      "gadm_file": "gadm41_KIR_0.json",
+      "gadm_country": "Kiribati",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Marshall Is.",
+      "ne_adm0_a3": "MHL",
+      "ne_sov_a3": "MHL",
+      "ne_gu_a3": "MHL",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "MHL"
+      ],
+      "gadm_match": "MHL",
+      "gadm_file": "gadm41_MHL_0.json",
+      "gadm_country": "MarshallIslands",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Trinidad and Tobago",
+      "ne_adm0_a3": "TTO",
+      "ne_sov_a3": "TTO",
+      "ne_gu_a3": "TTO",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "TTO"
+      ],
+      "gadm_match": "TTO",
+      "gadm_file": "gadm41_TTO_0.json",
+      "gadm_country": "TrinidadandTobago",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Grenada",
+      "ne_adm0_a3": "GRD",
+      "ne_sov_a3": "GRD",
+      "ne_gu_a3": "GRD",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "GRD"
+      ],
+      "gadm_match": "GRD",
+      "gadm_file": "gadm41_GRD_0.json",
+      "gadm_country": "Grenada",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "St. Vin. and Gren.",
+      "ne_adm0_a3": "VCT",
+      "ne_sov_a3": "VCT",
+      "ne_gu_a3": "VCT",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "VCT"
+      ],
+      "gadm_match": "VCT",
+      "gadm_file": "gadm41_VCT_0.json",
+      "gadm_country": "SaintVincentandtheGrenadines",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Barbados",
+      "ne_adm0_a3": "BRB",
+      "ne_sov_a3": "BRB",
+      "ne_gu_a3": "BRB",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "BRB"
+      ],
+      "gadm_match": "BRB",
+      "gadm_file": "gadm41_BRB_0.json",
+      "gadm_country": "Barbados",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Saint Lucia",
+      "ne_adm0_a3": "LCA",
+      "ne_sov_a3": "LCA",
+      "ne_gu_a3": "LCA",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "LCA"
+      ],
+      "gadm_match": "LCA",
+      "gadm_file": "gadm41_LCA_0.json",
+      "gadm_country": "SaintLucia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Dominica",
+      "ne_adm0_a3": "DMA",
+      "ne_sov_a3": "DMA",
+      "ne_gu_a3": "DMA",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "DMA"
+      ],
+      "gadm_match": "DMA",
+      "gadm_file": "gadm41_DMA_0.json",
+      "gadm_country": "Dominica",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "U.S. Minor Outlying Is.",
+      "ne_adm0_a3": "UMI",
+      "ne_sov_a3": "US1",
+      "ne_gu_a3": "UMI",
+      "ne_type": "Dependency",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "UMI"
+      ],
+      "gadm_match": "UMI",
+      "gadm_file": "gadm41_UMI_0.json",
+      "gadm_country": "UnitedStatesMinorOutlyingIsl",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Montserrat",
+      "ne_adm0_a3": "MSR",
+      "ne_sov_a3": "GB1",
+      "ne_gu_a3": "MSR",
+      "ne_type": "Dependency",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "MSR"
+      ],
+      "gadm_match": "MSR",
+      "gadm_file": "gadm41_MSR_0.json",
+      "gadm_country": "Montserrat",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Antigua and Barb.",
+      "ne_adm0_a3": "ATG",
+      "ne_sov_a3": "ATG",
+      "ne_gu_a3": "ATG",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "ATG"
+      ],
+      "gadm_match": "ATG",
+      "gadm_file": "gadm41_ATG_0.json",
+      "gadm_country": "AntiguaandBarbuda",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "St. Kitts and Nevis",
+      "ne_adm0_a3": "KNA",
+      "ne_sov_a3": "KNA",
+      "ne_gu_a3": "KNA",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "KNA"
+      ],
+      "gadm_match": "KNA",
+      "gadm_file": "gadm41_KNA_0.json",
+      "gadm_country": "SaintKittsandNevis",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "U.S. Virgin Is.",
+      "ne_adm0_a3": "VIR",
+      "ne_sov_a3": "US1",
+      "ne_gu_a3": "VIR",
+      "ne_type": "Dependency",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "VIR"
+      ],
+      "gadm_match": "VIR",
+      "gadm_file": "gadm41_VIR_0.json",
+      "gadm_country": "VirginIslands,U.S.",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "St-Barthélemy",
+      "ne_adm0_a3": "BLM",
+      "ne_sov_a3": "FR1",
+      "ne_gu_a3": "BLM",
+      "ne_type": "Dependency",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "BLM"
+      ],
+      "gadm_match": "BLM",
+      "gadm_file": "gadm41_BLM_0.json",
+      "gadm_country": "Saint-Barthélemy",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Puerto Rico",
+      "ne_adm0_a3": "PRI",
+      "ne_sov_a3": "US1",
+      "ne_gu_a3": "PRI",
+      "ne_type": "Dependency",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "PRI"
+      ],
+      "gadm_match": "PRI",
+      "gadm_file": "gadm41_PRI_0.json",
+      "gadm_country": "PuertoRico",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Anguilla",
+      "ne_adm0_a3": "AIA",
+      "ne_sov_a3": "GB1",
+      "ne_gu_a3": "AIA",
+      "ne_type": "Dependency",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "AIA"
+      ],
+      "gadm_match": "AIA",
+      "gadm_file": "gadm41_AIA_0.json",
+      "gadm_country": "Anguilla",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "British Virgin Is.",
+      "ne_adm0_a3": "VGB",
+      "ne_sov_a3": "GB1",
+      "ne_gu_a3": "VGB",
+      "ne_type": "Dependency",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "VGB"
+      ],
+      "gadm_match": "VGB",
+      "gadm_file": "gadm41_VGB_0.json",
+      "gadm_country": "BritishVirginIslands",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Jamaica",
+      "ne_adm0_a3": "JAM",
+      "ne_sov_a3": "JAM",
+      "ne_gu_a3": "JAM",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "JAM"
+      ],
+      "gadm_match": "JAM",
+      "gadm_file": "gadm41_JAM_0.json",
+      "gadm_country": "Jamaica",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Cayman Is.",
+      "ne_adm0_a3": "CYM",
+      "ne_sov_a3": "GB1",
+      "ne_gu_a3": "CYM",
+      "ne_type": "Dependency",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "CYM"
+      ],
+      "gadm_match": "CYM",
+      "gadm_file": "gadm41_CYM_0.json",
+      "gadm_country": "CaymanIslands",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Bermuda",
+      "ne_adm0_a3": "BMU",
+      "ne_sov_a3": "GB1",
+      "ne_gu_a3": "BMU",
+      "ne_type": "Dependency",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "BMU"
+      ],
+      "gadm_match": "BMU",
+      "gadm_file": "gadm41_BMU_0.json",
+      "gadm_country": "Bermuda",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Heard I. and McDonald Is.",
+      "ne_adm0_a3": "HMD",
+      "ne_sov_a3": "AU1",
+      "ne_gu_a3": "HMD",
+      "ne_type": "Dependency",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "HMD"
+      ],
+      "gadm_match": "HMD",
+      "gadm_file": "gadm41_HMD_0.json",
+      "gadm_country": "HeardIslandandMcDonaldIsland",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Saint Helena",
+      "ne_adm0_a3": "SHN",
+      "ne_sov_a3": "GB1",
+      "ne_gu_a3": "SHN",
+      "ne_type": "Dependency",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "SHN"
+      ],
+      "gadm_match": "SHN",
+      "gadm_file": "gadm41_SHN_0.json",
+      "gadm_country": "SaintHelena,AscensionandTris",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Mauritius",
+      "ne_adm0_a3": "MUS",
+      "ne_sov_a3": "MUS",
+      "ne_gu_a3": "MUS",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "MUS"
+      ],
+      "gadm_match": "MUS",
+      "gadm_file": "gadm41_MUS_0.json",
+      "gadm_country": "Mauritius",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Comoros",
+      "ne_adm0_a3": "COM",
+      "ne_sov_a3": "COM",
+      "ne_gu_a3": "COM",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "COM"
+      ],
+      "gadm_match": "COM",
+      "gadm_file": "gadm41_COM_0.json",
+      "gadm_country": "Comoros",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "São Tomé and Principe",
+      "ne_adm0_a3": "STP",
+      "ne_sov_a3": "STP",
+      "ne_gu_a3": "STP",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "STP"
+      ],
+      "gadm_match": "STP",
+      "gadm_file": "gadm41_STP_0.json",
+      "gadm_country": "SãoToméandPríncipe",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Cabo Verde",
+      "ne_adm0_a3": "CPV",
+      "ne_sov_a3": "CPV",
+      "ne_gu_a3": "CPV",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "CPV"
+      ],
+      "gadm_match": "CPV",
+      "gadm_file": "gadm41_CPV_0.json",
+      "gadm_country": "CaboVerde",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Malta",
+      "ne_adm0_a3": "MLT",
+      "ne_sov_a3": "MLT",
+      "ne_gu_a3": "MLT",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "MLT"
+      ],
+      "gadm_match": "MLT",
+      "gadm_file": "gadm41_MLT_0.json",
+      "gadm_country": "Malta",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Jersey",
+      "ne_adm0_a3": "JEY",
+      "ne_sov_a3": "GB1",
+      "ne_gu_a3": "JEY",
+      "ne_type": "Country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "JEY",
+        "CHI"
+      ],
+      "gadm_match": "JEY",
+      "gadm_file": "gadm41_JEY_0.json",
+      "gadm_country": "Jersey",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Guernsey",
+      "ne_adm0_a3": "GGY",
+      "ne_sov_a3": "GB1",
+      "ne_gu_a3": "GGY",
+      "ne_type": "Country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "GGY",
+        "CHI"
+      ],
+      "gadm_match": "GGY",
+      "gadm_file": "gadm41_GGY_0.json",
+      "gadm_country": "Guernsey",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Isle of Man",
+      "ne_adm0_a3": "IMN",
+      "ne_sov_a3": "GB1",
+      "ne_gu_a3": "IMN",
+      "ne_type": "Country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "IMN",
+        "IMY"
+      ],
+      "gadm_match": "IMN",
+      "gadm_file": "gadm41_IMN_0.json",
+      "gadm_country": "IsleofMan",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Åland",
+      "ne_adm0_a3": "ALD",
+      "ne_sov_a3": "FI1",
+      "ne_gu_a3": "ALD",
+      "ne_type": "Country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "ALD",
+        "ALA"
+      ],
+      "gadm_match": "ALA",
+      "gadm_file": "gadm41_ALA_0.json",
+      "gadm_country": "Åland",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Faeroe Is.",
+      "ne_adm0_a3": "FRO",
+      "ne_sov_a3": "DN1",
+      "ne_gu_a3": "FRO",
+      "ne_type": "Dependency",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "FRO"
+      ],
+      "gadm_match": "FRO",
+      "gadm_file": "gadm41_FRO_0.json",
+      "gadm_country": "FaroeIslands",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Indian Ocean Ter.",
+      "ne_adm0_a3": "IOA",
+      "ne_sov_a3": "AU1",
+      "ne_gu_a3": "IOA",
+      "ne_type": "Dependency",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "IOA",
+        "AUS"
+      ],
+      "gadm_match": "AUS",
+      "gadm_file": "gadm41_AUS_0.json",
+      "gadm_country": "Australia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Br. Indian Ocean Ter.",
+      "ne_adm0_a3": "IOT",
+      "ne_sov_a3": "GB1",
+      "ne_gu_a3": "IOT",
+      "ne_type": "Disputed",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "IOT",
+        "B69"
+      ],
+      "gadm_match": "IOT",
+      "gadm_file": "gadm41_IOT_0.json",
+      "gadm_country": "BritishIndianOceanTerritory",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Singapore",
+      "ne_adm0_a3": "SGP",
+      "ne_sov_a3": "SGP",
+      "ne_gu_a3": "SGP",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "SGP"
+      ],
+      "gadm_match": "SGP",
+      "gadm_file": "gadm41_SGP_0.json",
+      "gadm_country": "Singapore",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Norfolk Island",
+      "ne_adm0_a3": "NFK",
+      "ne_sov_a3": "AU1",
+      "ne_gu_a3": "NFK",
+      "ne_type": "Dependency",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "NFK"
+      ],
+      "gadm_match": "NFK",
+      "gadm_file": "gadm41_NFK_0.json",
+      "gadm_country": "NorfolkIsland",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Cook Is.",
+      "ne_adm0_a3": "COK",
+      "ne_sov_a3": "NZ1",
+      "ne_gu_a3": "COK",
+      "ne_type": "Dependency",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "COK"
+      ],
+      "gadm_match": "COK",
+      "gadm_file": "gadm41_COK_0.json",
+      "gadm_country": "CookIslands",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Tonga",
+      "ne_adm0_a3": "TON",
+      "ne_sov_a3": "TON",
+      "ne_gu_a3": "TON",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "TON"
+      ],
+      "gadm_match": "TON",
+      "gadm_file": "gadm41_TON_0.json",
+      "gadm_country": "Tonga",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Wallis and Futuna Is.",
+      "ne_adm0_a3": "WLF",
+      "ne_sov_a3": "FR1",
+      "ne_gu_a3": "WLF",
+      "ne_type": "Dependency",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "WLF"
+      ],
+      "gadm_match": "WLF",
+      "gadm_file": "gadm41_WLF_0.json",
+      "gadm_country": "WallisandFutuna",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Samoa",
+      "ne_adm0_a3": "WSM",
+      "ne_sov_a3": "WSM",
+      "ne_gu_a3": "WSM",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "WSM"
+      ],
+      "gadm_match": "WSM",
+      "gadm_file": "gadm41_WSM_0.json",
+      "gadm_country": "Samoa",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Solomon Is.",
+      "ne_adm0_a3": "SLB",
+      "ne_sov_a3": "SLB",
+      "ne_gu_a3": "SLB",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "SLB"
+      ],
+      "gadm_match": "SLB",
+      "gadm_file": "gadm41_SLB_0.json",
+      "gadm_country": "SolomonIslands",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Tuvalu",
+      "ne_adm0_a3": "TUV",
+      "ne_sov_a3": "TUV",
+      "ne_gu_a3": "TUV",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "TUV"
+      ],
+      "gadm_match": "TUV",
+      "gadm_file": "gadm41_TUV_0.json",
+      "gadm_country": "Tuvalu",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Maldives",
+      "ne_adm0_a3": "MDV",
+      "ne_sov_a3": "MDV",
+      "ne_gu_a3": "MDV",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "MDV"
+      ],
+      "gadm_match": "MDV",
+      "gadm_file": "gadm41_MDV_0.json",
+      "gadm_country": "Maldives",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Nauru",
+      "ne_adm0_a3": "NRU",
+      "ne_sov_a3": "NRU",
+      "ne_gu_a3": "NRU",
+      "ne_type": "Sovereign country",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "NRU"
+      ],
+      "gadm_match": "NRU",
+      "gadm_file": "gadm41_NRU_0.json",
+      "gadm_country": "Nauru",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Micronesia",
+      "ne_adm0_a3": "FSM",
+      "ne_sov_a3": "FSM",
+      "ne_gu_a3": "FSM",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "FSM"
+      ],
+      "gadm_match": "FSM",
+      "gadm_file": "gadm41_FSM_0.json",
+      "gadm_country": "Micronesia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "S. Geo. and the Is.",
+      "ne_adm0_a3": "SGS",
+      "ne_sov_a3": "GB1",
+      "ne_gu_a3": "SGS",
+      "ne_type": "Dependency",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "SGS"
+      ],
+      "gadm_match": "SGS",
+      "gadm_file": "gadm41_SGS_0.json",
+      "gadm_country": "SouthGeorgiaandtheSouthSand",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Falkland Is.",
+      "ne_adm0_a3": "FLK",
+      "ne_sov_a3": "GB1",
+      "ne_gu_a3": "FLK",
+      "ne_type": "Disputed",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "FLK",
+        "B12"
+      ],
+      "gadm_match": "FLK",
+      "gadm_file": "gadm41_FLK_0.json",
+      "gadm_country": "FalklandIslands",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Vanuatu",
+      "ne_adm0_a3": "VUT",
+      "ne_sov_a3": "VUT",
+      "ne_gu_a3": "VUT",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "VUT"
+      ],
+      "gadm_match": "VUT",
+      "gadm_file": "gadm41_VUT_0.json",
+      "gadm_country": "Vanuatu",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Niue",
+      "ne_adm0_a3": "NIU",
+      "ne_sov_a3": "NZ1",
+      "ne_gu_a3": "NIU",
+      "ne_type": "Dependency",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "NIU"
+      ],
+      "gadm_match": "NIU",
+      "gadm_file": "gadm41_NIU_0.json",
+      "gadm_country": "Niue",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "American Samoa",
+      "ne_adm0_a3": "ASM",
+      "ne_sov_a3": "US1",
+      "ne_gu_a3": "ASM",
+      "ne_type": "Dependency",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "ASM"
+      ],
+      "gadm_match": "ASM",
+      "gadm_file": "gadm41_ASM_0.json",
+      "gadm_country": "AmericanSamoa",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Palau",
+      "ne_adm0_a3": "PLW",
+      "ne_sov_a3": "PLW",
+      "ne_gu_a3": "PLW",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "PLW"
+      ],
+      "gadm_match": "PLW",
+      "gadm_file": "gadm41_PLW_0.json",
+      "gadm_country": "Palau",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Guam",
+      "ne_adm0_a3": "GUM",
+      "ne_sov_a3": "US1",
+      "ne_gu_a3": "GUM",
+      "ne_type": "Dependency",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "GUM"
+      ],
+      "gadm_match": "GUM",
+      "gadm_file": "gadm41_GUM_0.json",
+      "gadm_country": "Guam",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "N. Mariana Is.",
+      "ne_adm0_a3": "MNP",
+      "ne_sov_a3": "US1",
+      "ne_gu_a3": "MNP",
+      "ne_type": "Dependency",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "MNP"
+      ],
+      "gadm_match": "MNP",
+      "gadm_file": "gadm41_MNP_0.json",
+      "gadm_country": "NorthernMarianaIslands",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Bahrain",
+      "ne_adm0_a3": "BHR",
+      "ne_sov_a3": "BHR",
+      "ne_gu_a3": "BHR",
+      "ne_type": "Sovereign country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "BHR"
+      ],
+      "gadm_match": "BHR",
+      "gadm_file": "gadm41_BHR_0.json",
+      "gadm_country": "Bahrain",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Coral Sea Is.",
+      "ne_adm0_a3": "CSI",
+      "ne_sov_a3": "AU1",
+      "ne_gu_a3": "CSI",
+      "ne_type": "Dependency",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "CSI",
+        "AUS"
+      ],
+      "gadm_match": "AUS",
+      "gadm_file": "gadm41_AUS_0.json",
+      "gadm_country": "Australia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Spratly Is.",
+      "ne_adm0_a3": "PGA",
+      "ne_sov_a3": "PGA",
+      "ne_gu_a3": "PGA",
+      "ne_type": "Indeterminate",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "PGA",
+        "B46"
+      ],
+      "gadm_match": null,
+      "gadm_file": null,
+      "gadm_country": null,
+      "gadm_features": null,
+      "status": "NO_GADM"
+    },
+    {
+      "ne_name": "Clipperton I.",
+      "ne_adm0_a3": "CLP",
+      "ne_sov_a3": "FR1",
+      "ne_gu_a3": "CLP",
+      "ne_type": "Dependency",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "CLP",
+        "FRA"
+      ],
+      "gadm_match": "FRA",
+      "gadm_file": "gadm41_FRA_0.json",
+      "gadm_country": "France",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Macao",
+      "ne_adm0_a3": "MAC",
+      "ne_sov_a3": "CH1",
+      "ne_gu_a3": "MAC",
+      "ne_type": "Country",
+      "ne_geom": "MultiPolygon",
+      "candidates": [
+        "MAC"
+      ],
+      "gadm_match": null,
+      "gadm_file": null,
+      "gadm_country": null,
+      "gadm_features": null,
+      "status": "NO_GADM"
+    },
+    {
+      "ne_name": "Ashmore and Cartier Is.",
+      "ne_adm0_a3": "ATC",
+      "ne_sov_a3": "AU1",
+      "ne_gu_a3": "ATC",
+      "ne_type": "Dependency",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "ATC",
+        "AUS"
+      ],
+      "gadm_match": "AUS",
+      "gadm_file": "gadm41_AUS_0.json",
+      "gadm_country": "Australia",
+      "gadm_features": 1,
+      "status": "MATCHED"
+    },
+    {
+      "ne_name": "Bajo Nuevo Bank",
+      "ne_adm0_a3": "BJN",
+      "ne_sov_a3": "BJN",
+      "ne_gu_a3": "BJN",
+      "ne_type": "Indeterminate",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "BJN",
+        "B41"
+      ],
+      "gadm_match": null,
+      "gadm_file": null,
+      "gadm_country": null,
+      "gadm_features": null,
+      "status": "NO_GADM"
+    },
+    {
+      "ne_name": "Serranilla Bank",
+      "ne_adm0_a3": "SER",
+      "ne_sov_a3": "SER",
+      "ne_gu_a3": "SER",
+      "ne_type": "Indeterminate",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "SER",
+        "B42"
+      ],
+      "gadm_match": null,
+      "gadm_file": null,
+      "gadm_country": null,
+      "gadm_features": null,
+      "status": "NO_GADM"
+    },
+    {
+      "ne_name": "Scarborough Reef",
+      "ne_adm0_a3": "SCR",
+      "ne_sov_a3": "SCR",
+      "ne_gu_a3": "SCR",
+      "ne_type": "Indeterminate",
+      "ne_geom": "Polygon",
+      "candidates": [
+        "SCR",
+        "B70"
+      ],
+      "gadm_match": null,
+      "gadm_file": null,
+      "gadm_country": null,
+      "gadm_features": null,
+      "status": "NO_GADM"
+    }
+  ],
+  "gadmUnused": [
+    {
+      "code": "BES",
+      "file": "gadm41_BES_0.json",
+      "country": "Bonaire,SintEustatiusandSaba",
+      "featureCount": 1
+    },
+    {
+      "code": "BVT",
+      "file": "gadm41_BVT_0.json",
+      "country": "BouvetIsland",
+      "featureCount": 1
+    },
+    {
+      "code": "CCK",
+      "file": "gadm41_CCK_0.json",
+      "country": "CocosIslands",
+      "featureCount": 1
+    },
+    {
+      "code": "CXR",
+      "file": "gadm41_CXR_0.json",
+      "country": "ChristmasIsland",
+      "featureCount": 1
+    },
+    {
+      "code": "GLP",
+      "file": "gadm41_GLP_0.json",
+      "country": "Guadeloupe",
+      "featureCount": 1
+    },
+    {
+      "code": "GUF",
+      "file": "gadm41_GUF_0.json",
+      "country": "FrenchGuiana",
+      "featureCount": 1
+    },
+    {
+      "code": "MTQ",
+      "file": "gadm41_MTQ_0.json",
+      "country": "Martinique",
+      "featureCount": 1
+    },
+    {
+      "code": "MYT",
+      "file": "gadm41_MYT_0.json",
+      "country": "Mayotte",
+      "featureCount": 1
+    },
+    {
+      "code": "REU",
+      "file": "gadm41_REU_0.json",
+      "country": "Réunion",
+      "featureCount": 1
+    },
+    {
+      "code": "SJM",
+      "file": "gadm41_SJM_0.json",
+      "country": "SvalbardandJanMayen",
+      "featureCount": 1
+    },
+    {
+      "code": "TKL",
+      "file": "gadm41_TKL_0.json",
+      "country": "Tokelau",
+      "featureCount": 1
+    },
+    {
+      "code": "XAD",
+      "file": "gadm41_XAD_0.json",
+      "country": "AkrotiriandDhekelia",
+      "featureCount": 1
+    },
+    {
+      "code": "XCA",
+      "file": "gadm41_XCA_0.json",
+      "country": "CaspianSea",
+      "featureCount": 1
+    },
+    {
+      "code": "XCL",
+      "file": "gadm41_XCL_0.json",
+      "country": "ClippertonIsland",
+      "featureCount": 1
+    },
+    {
+      "code": "XKO",
+      "file": "gadm41_XKO_0.json",
+      "country": "Kosovo",
+      "featureCount": 1
+    },
+    {
+      "code": "XPI",
+      "file": "gadm41_XPI_0.json",
+      "country": "ParacelIslands",
+      "featureCount": 1
+    },
+    {
+      "code": "XSP",
+      "file": "gadm41_XSP_0.json",
+      "country": "SpratlyIslands",
+      "featureCount": 1
+    },
+    {
+      "code": "ZNC",
+      "file": "gadm41_ZNC_0.json",
+      "country": "NorthernCyprus",
+      "featureCount": 1
+    }
+  ]
+}

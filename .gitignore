@@ -1,0 +1,42 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+data_ne/
+data/binary/
+public/data/binary/
+
+data_gadm/
+
+# Mapping & Debug
+check_*.js
+verify_*.js
+debug_*.cjs
+simulate_click.js
+analyze_*.js
+analyze_*.cjs
+test_*.js
+refactor.cjs
+dev_webgpu/
+geojson_viewer/
