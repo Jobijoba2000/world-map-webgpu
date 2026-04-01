@@ -70,11 +70,9 @@ export const NATURAL_EARTH_PROVIDER = {
         this._statesLoaded = false;
         this._statesPromise = null;
 
-        const urlParams = new URL(window.location.href).searchParams;
-        const morphing = urlParams.get('morphing') !== 'false';
-        let proj = urlParams.get('proj') || 'mercator';
-        if (proj === 'naturalearth2') proj = 'ne2';
-        this._suffix = morphing ? '' : `_${proj}`;
+        // Le morphing est désormais forcé par défaut, on charge toujours le binaire complet
+        this._suffix = '';
+
 
         const cData = await fetchAndDecode(`data/binary/${res}/countries_${res}${this._suffix}.bin`);
 

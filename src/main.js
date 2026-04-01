@@ -100,7 +100,7 @@ const loaders = setupDataLoaders({
   getGraticulesEnabled: () => appState.get('graticulesEnabled'),
   getTheme: () => theme,
   getCurrentClampLat: () => currentClampLat,
-  getMorphingEnabled: () => new URL(window.location.href).searchParams.get('morphing') !== 'false',
+  getMorphingEnabled: () => true,
   mapState,
   redraw
 });
@@ -116,19 +116,7 @@ appState.subscribe((state, key, value) => {
       loaders.updateTheme(); // Much faster than loadMapBase
       break;
     case 'projection':
-      const urlParams = new URL(window.location.href).searchParams;
-      const morphingEnabled = urlParams.get('morphing') !== 'false';
-
-      if (!morphingEnabled) {
-        urlParams.set('proj', value);
-        window.history.pushState({}, '', '?' + urlParams.toString());
-        // Réinitialiser la caméra pour s'adapter à la nouvelle projection immédiatement
-        setProjection(value, false);
-        // Recharger complètement le fichier binaire spécifique
-        if (loaders) loaders.loadGlobalData();
-      } else {
-        setProjection(value);
-      }
+      setProjection(value);
       currentClampLat = (value === 'mercator' || value === 'miller') ? 85.0511 : 89.9;
       break;
     case 'graticulesEnabled':

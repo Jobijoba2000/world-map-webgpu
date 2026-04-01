@@ -405,26 +405,19 @@ async function run() {
             fs.mkdirSync(outputDir, { recursive: true });
         }
 
-        const exportVariations = (processedData, baseName) => {
-            packFile(processedData, path.join(outputDir, `${baseName}.bin`), 'all', 0);
-            packFile(processedData, path.join(outputDir, `${baseName}_mercator.bin`), 'mercator', 0);
-            packFile(processedData, path.join(outputDir, `${baseName}_ne2.bin`), 'ne2', 2);
-            packFile(processedData, path.join(outputDir, `${baseName}_mollweide.bin`), 'mollweide', 4);
-            packFile(processedData, path.join(outputDir, `${baseName}_orthographic.bin`), 'orthographic', 6);
-        };
-
         if (fs.existsSync(inputCountries)) {
             const countries = JSON.parse(fs.readFileSync(inputCountries, 'utf8'));
             const pC = processFeatures(countries.features, `Countries (${res})`, false);
-            exportVariations(pC, `countries_${res}`);
+            packFile(pC, path.join(outputDir, `countries_${res}.bin`), 'all', 0);
         } else {
             console.warn(`[WARN] Missing ${inputCountries}, skipping...`);
         }
 
+
         if ((res === '10m' || res === '5m') && fs.existsSync(inputStates)) {
             const states = JSON.parse(fs.readFileSync(inputStates, 'utf8'));
             const pS = processFeatures(states.features, `States (${res})`, true);
-            exportVariations(pS, `states_${res}`);
+            packFile(pS, path.join(outputDir, `states_${res}.bin`), 'all', 0);
         } else if (res !== '10m' && res !== '5m') {
             console.log(`[INFO] Skipping states rendering for ${res} as per user request.`);
         }
