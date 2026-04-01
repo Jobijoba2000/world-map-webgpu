@@ -190,7 +190,17 @@ let lastTime = performance.now();
 let frameCount = 0;
 const fpsElement = document.getElementById('fps-counter');
 
+function updateFPSCounter() {
+  frameCount++;
+  const now = performance.now();
+  if (now - lastTime >= 1000) {
+    if (fpsElement) fpsElement.innerText = `FPS: ${frameCount}`;
+    frameCount = 0;
+    lastTime = now;
+  }
   requestAnimationFrame(updateFPSCounter);
+}
+updateFPSCounter();
 }
 
 startApp();

@@ -5,7 +5,7 @@ import { buffer as gpuBuffer } from './gpu.js';
 import { appState } from '../state/appState.js';
 import { parseHexColor } from '../math/geoUtils.js';
 
-let currentMonth   = '07_july';
+let currentMonth = '07_july';
 let currentVariant = 'extreme';
 
 // ─── Satellite texture ────────────────────────────────────────────────────────
@@ -56,16 +56,16 @@ export function ensureSatelliteLoaded() {
     if (appState.get('showSatellite') && !satelliteImage.src) updateSatelliteSource();
 }
 export function setSatelliteVariant(v) { currentVariant = v; updateSatelliteSource(); }
-export function setSatelliteMonth(m)   { currentMonth   = m; updateSatelliteSource(); }
+export function setSatelliteMonth(m) { currentMonth = m; updateSatelliteSource(); }
 
 // ─── Dense outline ────────────────────────────────────────────────────────────
 export function getDenseOutline() {
     const ring = [];
     const step = 2;
     for (let lon = -180; lon <= 180; lon += step) ring.push([lon, -90]);
-    for (let lat = -90;  lat <= 90;  lat += step) ring.push([180, lat]);
-    for (let lon = 180;  lon >= -180; lon -= step) ring.push([lon, 90]);
-    for (let lat = 90;   lat >= -90;  lat -= step) ring.push([-180, lat]);
+    for (let lat = -90; lat <= 90; lat += step) ring.push([180, lat]);
+    for (let lon = 180; lon >= -180; lon -= step) ring.push([lon, 90]);
+    for (let lat = 90; lat >= -90; lat -= step) ring.push([-180, lat]);
     return [ring];
 }
 
@@ -74,18 +74,18 @@ function buildCircleData(n = 128) {
     // Interleaved: [pA.xy, pB.xy, dir] × 6 verts per segment (2 triangles)
     const verts = [];
     for (let i = 0; i < n; i++) {
-        const a1 = (i       / n) * Math.PI * 2;
+        const a1 = (i / n) * Math.PI * 2;
         const a2 = ((i + 1) / n) * Math.PI * 2;
         const p1 = [Math.cos(a1), Math.sin(a1)];
         const p2 = [Math.cos(a2), Math.sin(a2)];
         // Triangle 1
-        verts.push(...p1, ...p2,  1.0, 0,  // pA, pB, dir, pad
-                   ...p1, ...p2, -1.0, 0,
-                   ...p2, ...p1,  1.0, 0);
+        verts.push(...p1, ...p2, 1.0, 0,  // pA, pB, dir, pad
+            ...p1, ...p2, -1.0, 0,
+            ...p2, ...p1, 1.0, 0);
         // Triangle 2
-        verts.push(...p2, ...p1,  1.0, 0,
-                   ...p2, ...p1, -1.0, 0,
-                   ...p1, ...p2, -1.0, 0);
+        verts.push(...p2, ...p1, 1.0, 0,
+            ...p2, ...p1, -1.0, 0,
+            ...p1, ...p2, -1.0, 0);
     }
     return new Float32Array(verts);
 }
@@ -102,30 +102,30 @@ export function createRenderer(deps) {
     // Globe circle geometry — buffer unique partagé
     const circleData = buildCircleData(128);
     const circleVertexBuffer = gpuBuffer(circleData);
-    const circleCount        = circleData.length / 5; // 5 floats per vertex
+    const circleCount = circleData.length / 6; // 6 floats per vertex
 
     // Couleurs (cache depuis appState)
-    let strokeColor        = parseHexColor(appState.get('borderColor'));
-    let gratColor          = parseHexColor(appState.get('gratColor'));
-    let gratOpacityParam   = appState.get('gratOpacity');
-    let outlineThickBase   = appState.get('borderWidth');
-    let graticulesEnabled  = appState.get('graticulesEnabled');
+    let strokeColor = parseHexColor(appState.get('borderColor'));
+    let gratColor = parseHexColor(appState.get('gratColor'));
+    let gratOpacityParam = appState.get('gratOpacity');
+    let outlineThickBase = appState.get('borderWidth');
+    let graticulesEnabled = appState.get('graticulesEnabled');
     let mapBackgroundColor = parseHexColor(appState.get('mapBackgroundColor'));
-    let labelColor         = parseHexColor(appState.get('fontColor')        || '#ffffff');
-    let labelHaloColor     = parseHexColor(appState.get('fontOutlineColor') || '#000000');
-    let labelHaloThick     = appState.get('fontOutlineWidth') || 2.0;
+    let labelColor = parseHexColor(appState.get('fontColor') || '#ffffff');
+    let labelHaloColor = parseHexColor(appState.get('fontOutlineColor') || '#000000');
+    let labelHaloThick = appState.get('fontOutlineWidth') || 2.0;
 
     appState.subscribe((_, key, value) => {
         switch (key) {
             case 'mapBackgroundColor': mapBackgroundColor = parseHexColor(value); break;
-            case 'gratColor':         gratColor          = parseHexColor(value); break;
-            case 'gratOpacity':       gratOpacityParam   = value; break;
-            case 'borderColor':       strokeColor        = parseHexColor(value); break;
-            case 'borderWidth':       outlineThickBase   = value; break;
-            case 'fontColor':         labelColor         = parseHexColor(value); break;
-            case 'fontOutlineColor':  labelHaloColor     = parseHexColor(value); break;
-            case 'fontOutlineWidth':  labelHaloThick     = value; break;
-            case 'graticulesEnabled': graticulesEnabled  = value; break;
+            case 'gratColor': gratColor = parseHexColor(value); break;
+            case 'gratOpacity': gratOpacityParam = value; break;
+            case 'borderColor': strokeColor = parseHexColor(value); break;
+            case 'borderWidth': outlineThickBase = value; break;
+            case 'fontColor': labelColor = parseHexColor(value); break;
+            case 'fontOutlineColor': labelHaloColor = parseHexColor(value); break;
+            case 'fontOutlineWidth': labelHaloThick = value; break;
+            case 'graticulesEnabled': graticulesEnabled = value; break;
         }
     });
 
@@ -136,21 +136,21 @@ export function createRenderer(deps) {
         // ── Début frame ──────────────────────────────────────────────────────
         resetUniformRing();
 
-        const uTranslate  = [zoomState.x, zoomState.y];
-        const uScale      = zoomState.k;
+        const uTranslate = [zoomState.x, zoomState.y];
+        const uScale = zoomState.k;
         const outlineColor = parseHexColor(appState.get('outlineColor'));
 
         const dynamicThickness = 1.0 * Math.pow(Math.min(zoomState.k, 2000), 0.256);
-        const gratThickness    = 1.2 * Math.pow(Math.min(zoomState.k, 150),  0.23);
+        const gratThickness = 1.2 * Math.pow(Math.min(zoomState.k, 150), 0.23);
 
-        const loadedRegions    = getLoadedRegions();
-        const isAnyLoaded      = loadedRegions.size > 0;
-        const exclusiveMode    = getExclusiveFocusMode();
-        const currentQuality   = appState.get('default_quality') || '10m';
-        const showSatellite    = appState.get('showSatellite');
-        const showStrokes      = appState.get('showStrokes');
-        const showLabels       = appState.get('showLabels');
-        const showColors       = appState.get('showColors');
+        const loadedRegions = getLoadedRegions();
+        const isAnyLoaded = loadedRegions.size > 0;
+        const exclusiveMode = getExclusiveFocusMode();
+        const currentQuality = appState.get('default_quality') || '10m';
+        const showSatellite = appState.get('showSatellite');
+        const showStrokes = appState.get('showStrokes');
+        const showLabels = appState.get('showLabels');
+        const showColors = appState.get('showColors');
 
         const satTex = satelliteTextureFn || { _gpuView: null, _gpuSampler: null };
 
@@ -159,9 +159,9 @@ export function createRenderer(deps) {
             uFrom: morphState.uFrom, uTo: morphState.uTo, uMorph: morphState.uMorph,
             uTranslate, uScale,
             uResolution: [width, height],
-            uRotate:     orthoRotate,
-            uOpacity:    1.0,
-            uOffset:     0.0,
+            uRotate: orthoRotate,
+            uOpacity: 1.0,
+            uOffset: 0.0,
             uShowSatellite: showSatellite ? 1.0 : 0.0,
             uSatelliteTexture: satTex,
         };
@@ -177,7 +177,7 @@ export function createRenderer(deps) {
 
             let itemOpacity = 1.0;
             if (!item.isRegion && isAnyLoaded) {
-                const focused = loadedRegions.has(item.feature.iso);
+                const focused = loadedRegions.has(item.id) || (item.feature && loadedRegions.has(item.feature.iso));
                 itemOpacity = exclusiveMode ? (focused ? 1.0 : 0.0) : (focused ? 1.0 : 0.4);
             }
 
@@ -201,26 +201,26 @@ export function createRenderer(deps) {
             }
         });
 
-        const graticuleData       = getGraticuleRenderData();
-        const bgRenderData        = getBgRenderData();
-        const outlineHorizontal   = getOutlineHorizontalData();
-        const outlineVertical     = getOutlineVerticalData();
+        const graticuleData = getGraticuleRenderData();
+        const bgRenderData = getBgRenderData();
+        const outlineHorizontal = getOutlineHorizontalData();
+        const outlineVertical = getOutlineVerticalData();
 
         // ── Globe opacity ────────────────────────────────────────────────────
         let globeOpacity = 0.0;
         if (morphState.uFrom === 3.0 && morphState.uTo === 3.0) globeOpacity = 1.0;
         else if (morphState.uFrom === 3.0) globeOpacity = 1.0 - morphState.uMorph;
-        else if (morphState.uTo   === 3.0) globeOpacity = morphState.uMorph;
+        else if (morphState.uTo === 3.0) globeOpacity = morphState.uMorph;
 
         // ── Encoder WebGPU ────────────────────────────────────────────────────
         const encoder = device.createCommandEncoder({ label: 'frame' });
-        const view    = gpuContext.getCurrentTexture().createView();
+        const view = gpuContext.getCurrentTexture().createView();
 
         const pass = encoder.beginRenderPass({
             colorAttachments: [{
                 view,
                 clearValue: { r: 0, g: 0, b: 0, a: 1 },
-                loadOp:  'clear',
+                loadOp: 'clear',
                 storeOp: 'store',
             }],
         });
@@ -229,6 +229,7 @@ export function createRenderer(deps) {
 
         // ── Globe background ──────────────────────────────────────────────────
         if (globeOpacity > 0.0) {
+            /*
             drawGlobeBackground(pass, {
                 uRadius: 160.0 * zoomState.k, uStrokeWidth: 0,
                 uCenter: [width / 2, height / 2],
@@ -236,6 +237,7 @@ export function createRenderer(deps) {
                 uColor: mapBackgroundColor, uStrokeColor: [0, 0, 0],
                 uOpacity: globeOpacity,
             });
+            */
             if (morphState.uTo !== 0.0) {
                 drawThickCircle(pass, {
                     circleVertexBuffer, count: circleCount,
@@ -321,23 +323,23 @@ export function createRenderer(deps) {
                 if (item.positions && item.count > 0) {
                     activeText.push({
                         ...baseProps,
-                        uPositions:  item.positions,
-                        uUvs:        item.uvs,
-                        aMercator:   item.aMercator,
-                        aNE2:        item.aNE2,
-                        aMollweide:  item.aMollweide,
-                        aLonLat:     item.aLonLat,
-                        uFontAtlas:  fontAtlas.texture,
-                        uColor:      labelColor,
-                        uHaloColor:  labelHaloColor,
-                        uHaloThick:  labelHaloThick,
-                        uAtlasSize:  [fontAtlas.texSize, fontAtlas.texSize],
-                        uSizeMerc:   (item.sizes?.[0] !== undefined) ? item.sizes[0] : (item.size || 1.0),
-                        uSizeNE2:    (item.sizes?.[1] !== undefined) ? item.sizes[1] : (item.size || 1.0),
-                        uSizeMoll:   (item.sizes?.[2] !== undefined) ? item.sizes[2] : (item.size || 1.0),
-                        uSizeOrtho:  (item.sizes?.[3] !== undefined) ? item.sizes[3] : (item.size || 1.0),
-                        uOpacity:    labelOpacity,
-                        count:       item.count,
+                        uPositions: item.positions,
+                        uUvs: item.uvs,
+                        aMercator: item.aMercator,
+                        aNE2: item.aNE2,
+                        aMollweide: item.aMollweide,
+                        aLonLat: item.aLonLat,
+                        uFontAtlas: fontAtlas.texture,
+                        uColor: labelColor,
+                        uHaloColor: labelHaloColor,
+                        uHaloThick: labelHaloThick,
+                        uAtlasSize: [fontAtlas.texSize, fontAtlas.texSize],
+                        uSizeMerc: (item.sizes?.[0] !== undefined) ? item.sizes[0] : (item.size || 1.0),
+                        uSizeNE2: (item.sizes?.[1] !== undefined) ? item.sizes[1] : (item.size || 1.0),
+                        uSizeMoll: (item.sizes?.[2] !== undefined) ? item.sizes[2] : (item.size || 1.0),
+                        uSizeOrtho: (item.sizes?.[3] !== undefined) ? item.sizes[3] : (item.size || 1.0),
+                        uOpacity: labelOpacity,
+                        count: item.count,
                     });
                 }
             });

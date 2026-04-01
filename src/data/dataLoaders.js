@@ -364,12 +364,21 @@ export function setupDataLoaders(deps) {
             }
         }
 
-        const buf_pM = pM.length > 0 ? gpuBuffer(pM) : dummyBuffer;
+        // We must ensure that ALL Vertex Buffers have the same vertex count to avoid WebGPU draw errors,
+        // even if the shader doesn't use the inactive projections.
+        const buf_pM   = pM.length > 0   ? gpuBuffer(pM) : null;
+        const buf_pN   = pN.length > 0   ? gpuBuffer(pN) : null;
+        const buf_pMo  = pMo.length > 0  ? gpuBuffer(pMo) : null;
+        const buf_pL   = pL.length > 0   ? gpuBuffer(pL) : null;
+
+        // The fallback should be any of the non-null buffers.
+        const anyBuf = buf_pN || buf_pMo || buf_pL || buf_pM || dummyBuffer;
+
         mapState.bgRenderData = {
-            posMercator: buf_pM,
-            posNE2: pN.length > 0 ? gpuBuffer(pN) : buf_pM,
-            posMollweide: pMo.length > 0 ? gpuBuffer(pMo) : buf_pM,
-            posLonLat: pL.length > 0 ? gpuBuffer(pL) : buf_pM,
+            posMercator:  buf_pM  || anyBuf,
+            posNE2:       buf_pN  || anyBuf,
+            posMollweide: buf_pMo || anyBuf,
+            posLonLat:    buf_pL  || anyBuf,
             uv: gpuBuffer(uvs),
             colors: gpuBuffer(cols),
             barycentric: gpuBuffer(barys),
@@ -545,7 +554,7 @@ export function setupDataLoaders(deps) {
         if (v.geometry.type === 'Polygon') addGeo(v.geometry.coordinates);
         else if (v.geometry.type === 'MultiPolygon') v.geometry.coordinates.forEach(r => addGeo(r));
 
-        if (allPosMerc.length > 0) {
+        if (allPosMerc.length > 0 || allPosNE2.length > 0 || allPosMoll.length > 0 || allPosLonLat.length > 0) {
             const bGeo = geometryBox(v.geometry);
             const combinedGeom = {
                 p_Merc: allP_M, pr_Merc: allPr_M, n_Merc: allNx_M,
@@ -555,6 +564,13 @@ export function setupDataLoaders(deps) {
                 sides: allSides,
                 indices: allIndices
             };
+
+            const buf_pM  = allPosMerc.length > 0   ? gpuBuffer(allPosMerc) : null;
+            const buf_pN  = allPosNE2.length > 0    ? gpuBuffer(allPosNE2) : null;
+            const buf_pMo = allPosMoll.length > 0   ? gpuBuffer(allPosMoll) : null;
+            const buf_pL  = allPosLonLat.length > 0 ? gpuBuffer(allPosLonLat) : null;
+
+            const anyBuf = buf_pN || buf_pMo || buf_pL || buf_pM || dummyBuffer;
 
             mapState.renderList.push({
                 feature: v,
@@ -572,10 +588,10 @@ export function setupDataLoaders(deps) {
 
                     return geometryBoxProjected(v.geometry, projection);
                 })(),
-                posMercator: allPosMerc.length > 0 ? gpuBuffer(allPosMerc) : dummyBuffer,
-                posNE2: allPosNE2.length > 0 ? gpuBuffer(allPosNE2) : (allPosMerc.length > 0 ? gpuBuffer(allPosMerc) : dummyBuffer),
-                posMollweide: allPosMoll.length > 0 ? gpuBuffer(allPosMoll) : (allPosMerc.length > 0 ? gpuBuffer(allPosMerc) : dummyBuffer),
-                posLonLat: allPosLonLat.length > 0 ? gpuBuffer(allPosLonLat) : (allPosMerc.length > 0 ? gpuBuffer(allPosMerc) : dummyBuffer),
+                posMercator:  buf_pM  || anyBuf,
+                posNE2:       buf_pN  || anyBuf,
+                posMollweide: buf_pMo || anyBuf,
+                posLonLat:    buf_pL  || anyBuf,
                 colors: gpuBuffer(allColors), uv: gpuBuffer(allUVs),
                 count: allColors.length,
                 lineVertexBuffer: allSides.length > 0 ? interleaveLineData(combinedGeom) : null,

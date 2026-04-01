@@ -13,20 +13,20 @@
 import { device, presentationFormat } from '../core/gpuContext.js';
 
 // ─── Constantes ────────────────────────────────────────────────────────────────
-const RING_SLOTS   = 4096;      // slots max par frame
-const SLOT_STRIDE  = 256;       // bytes par slot (alignement typique = 256)
-const RING_SIZE    = RING_SLOTS * SLOT_STRIDE;
+const RING_SLOTS = 4096;      // slots max par frame
+const SLOT_STRIDE = 256;       // bytes par slot (alignement typique = 256)
+const RING_SIZE = RING_SLOTS * SLOT_STRIDE;
 
 // ─── Blend state standard (src_alpha / one_minus_src_alpha) ────────────────────
 const BLEND_OVER = {
     color: { srcFactor: 'src-alpha', dstFactor: 'one-minus-src-alpha', operation: 'add' },
-    alpha: { srcFactor: 'one',       dstFactor: 'one-minus-src-alpha', operation: 'add' },
+    alpha: { srcFactor: 'one', dstFactor: 'one-minus-src-alpha', operation: 'add' },
 };
 
 // ─── Ring buffer uniforme global (partagé par toutes les pipelines) ────────────
 let uniformRingBuffer = null;
-let uniformRingArray  = null;   // Float32Array view sur le même buffer CPU (pour writeBuffer)
-let ringSlotIndex     = 0;      // reset chaque frame
+let uniformRingArray = null;   // Float32Array view sur le même buffer CPU (pour writeBuffer)
+let ringSlotIndex = 0;      // reset chaque frame
 
 function ensureRingBuffer() {
     if (!uniformRingBuffer) {
@@ -152,20 +152,20 @@ fn getPos(idx: f32, m: vec2f, n: vec2f, mo: vec2f, ortho: vec3f, rawM: vec2f) ->
 
 // Vertex buffer layout for polygons (6 separate buffers → 6 locations)
 const POLY_VB_LAYOUTS = [
-    { arrayStride: 8,  attributes: [{ shaderLocation: 0, offset: 0, format: 'float32x2' }] }, // aMerc
-    { arrayStride: 8,  attributes: [{ shaderLocation: 1, offset: 0, format: 'float32x2' }] }, // aNE2
-    { arrayStride: 8,  attributes: [{ shaderLocation: 2, offset: 0, format: 'float32x2' }] }, // aMoll
-    { arrayStride: 8,  attributes: [{ shaderLocation: 3, offset: 0, format: 'float32x2' }] }, // aLL
-    { arrayStride: 8,  attributes: [{ shaderLocation: 4, offset: 0, format: 'float32x2' }] }, // aUV
+    { arrayStride: 8, attributes: [{ shaderLocation: 0, offset: 0, format: 'float32x2' }] }, // aMerc
+    { arrayStride: 8, attributes: [{ shaderLocation: 1, offset: 0, format: 'float32x2' }] }, // aNE2
+    { arrayStride: 8, attributes: [{ shaderLocation: 2, offset: 0, format: 'float32x2' }] }, // aMoll
+    { arrayStride: 8, attributes: [{ shaderLocation: 3, offset: 0, format: 'float32x2' }] }, // aLL
+    { arrayStride: 8, attributes: [{ shaderLocation: 4, offset: 0, format: 'float32x2' }] }, // aUV
     { arrayStride: 12, attributes: [{ shaderLocation: 5, offset: 0, format: 'float32x3' }] }, // aColor
 ];
 
-let polyPipeline      = null;
-let polyBGL_Uniforms  = null;  // layout group 0 (uniforms, dynamic)
-let polyBGL_Texture   = null;  // layout group 1 (sampler + texture)
-let polyBG_Uniforms   = null;  // bind group group 0
-let polyBG_Texture    = null;  // bind group group 1 (dépend de la texture)
-let lastSatTexView    = null;
+let polyPipeline = null;
+let polyBGL_Uniforms = null;  // layout group 0 (uniforms, dynamic)
+let polyBGL_Texture = null;  // layout group 1 (sampler + texture)
+let polyBG_Uniforms = null;  // bind group group 0
+let polyBG_Texture = null;  // bind group group 1 (dépend de la texture)
+let lastSatTexView = null;
 
 function ensurePolyPipeline() {
     if (polyPipeline) return;
@@ -174,8 +174,10 @@ function ensurePolyPipeline() {
 
     polyBGL_Uniforms = device.createBindGroupLayout({
         label: 'poly-bgl-u',
-        entries: [{ binding: 0, visibility: GPUShaderStage.VERTEX | GPUShaderStage.FRAGMENT,
-            buffer: { type: 'uniform', hasDynamicOffset: true, minBindingSize: 56 } }],
+        entries: [{
+            binding: 0, visibility: GPUShaderStage.VERTEX | GPUShaderStage.FRAGMENT,
+            buffer: { type: 'uniform', hasDynamicOffset: true, minBindingSize: 56 }
+        }],
     });
     polyBGL_Texture = device.createBindGroupLayout({
         label: 'poly-bgl-t',
@@ -218,11 +220,11 @@ function ensurePolyTexBindGroup(texFn) {
 const polyUniformBuf = new Float32Array(16); // 64 bytes / 4
 
 function writePolyUniforms(p) {
-    polyUniformBuf[0]  = p.uFrom;    polyUniformBuf[1]  = p.uTo;
-    polyUniformBuf[2]  = p.uMorph;   polyUniformBuf[3]  = p.uOpacity;
-    polyUniformBuf[4]  = p.uTranslate[0]; polyUniformBuf[5] = p.uTranslate[1];
-    polyUniformBuf[6]  = p.uScale;   polyUniformBuf[7]  = p.uOffset;
-    polyUniformBuf[8]  = p.uResolution[0]; polyUniformBuf[9] = p.uResolution[1];
+    polyUniformBuf[0] = p.uFrom; polyUniformBuf[1] = p.uTo;
+    polyUniformBuf[2] = p.uMorph; polyUniformBuf[3] = p.uOpacity;
+    polyUniformBuf[4] = p.uTranslate[0]; polyUniformBuf[5] = p.uTranslate[1];
+    polyUniformBuf[6] = p.uScale; polyUniformBuf[7] = p.uOffset;
+    polyUniformBuf[8] = p.uResolution[0]; polyUniformBuf[9] = p.uResolution[1];
     polyUniformBuf[10] = p.uRotate[0]; polyUniformBuf[11] = p.uRotate[1];
     polyUniformBuf[12] = p.uShowSatellite; polyUniformBuf[13] = 0;
 }
@@ -261,23 +263,23 @@ export function drawPolygons(pass, propsArray) {
 // Vertex buffer: un seul buffer interleaved 26 float32 par vertex
 // [Merc.xy, PrevMerc.xy, NextMerc.xy, NE2.xy, PrevNE2.xy, NextNE2.xy,
 //  Moll.xy, PrevMoll.xy, NextMoll.xy, LL.xy, PrevLL.xy, NextLL.xy, Side, 0]
-const LINE_STRIDE   = 26 * 4; // 104 bytes
+const LINE_STRIDE = 26 * 4; // 104 bytes
 const LINE_VB_LAYOUT = [{
     arrayStride: LINE_STRIDE,
     attributes: [
-        { shaderLocation: 0,  offset:  0, format: 'float32x2' }, // aMerc
-        { shaderLocation: 1,  offset:  8, format: 'float32x2' }, // aPrevMerc
-        { shaderLocation: 2,  offset: 16, format: 'float32x2' }, // aNextMerc
-        { shaderLocation: 3,  offset: 24, format: 'float32x2' }, // aNE2
-        { shaderLocation: 4,  offset: 32, format: 'float32x2' }, // aPrevNE2
-        { shaderLocation: 5,  offset: 40, format: 'float32x2' }, // aNextNE2
-        { shaderLocation: 6,  offset: 48, format: 'float32x2' }, // aMoll
-        { shaderLocation: 7,  offset: 56, format: 'float32x2' }, // aPrevMoll
-        { shaderLocation: 8,  offset: 64, format: 'float32x2' }, // aNextMoll
-        { shaderLocation: 9,  offset: 72, format: 'float32x2' }, // aLL
+        { shaderLocation: 0, offset: 0, format: 'float32x2' }, // aMerc
+        { shaderLocation: 1, offset: 8, format: 'float32x2' }, // aPrevMerc
+        { shaderLocation: 2, offset: 16, format: 'float32x2' }, // aNextMerc
+        { shaderLocation: 3, offset: 24, format: 'float32x2' }, // aNE2
+        { shaderLocation: 4, offset: 32, format: 'float32x2' }, // aPrevNE2
+        { shaderLocation: 5, offset: 40, format: 'float32x2' }, // aNextNE2
+        { shaderLocation: 6, offset: 48, format: 'float32x2' }, // aMoll
+        { shaderLocation: 7, offset: 56, format: 'float32x2' }, // aPrevMoll
+        { shaderLocation: 8, offset: 64, format: 'float32x2' }, // aNextMoll
+        { shaderLocation: 9, offset: 72, format: 'float32x2' }, // aLL
         { shaderLocation: 10, offset: 80, format: 'float32x2' }, // aPrevLL
         { shaderLocation: 11, offset: 88, format: 'float32x2' }, // aNextLL
-        { shaderLocation: 12, offset: 96, format: 'float32'   }, // aSide
+        { shaderLocation: 12, offset: 96, format: 'float32' }, // aSide
     ],
 }];
 
@@ -370,10 +372,10 @@ fn getScreenPos(idx: f32, pm: vec2f, pn: vec2f, pmo: vec2f, pll: vec2f, center: 
 }
 `;
 
-let linePipeline   = null;
-let lineBGL        = null;
-let lineBG         = null;
-const lineUniBuf   = new Float32Array(16); // 64 bytes
+let linePipeline = null;
+let lineBGL = null;
+let lineBG = null;
+const lineUniBuf = new Float32Array(16); // 64 bytes
 
 function ensureLinePipeline() {
     if (linePipeline) return;
@@ -381,8 +383,10 @@ function ensureLinePipeline() {
     const mod = makeShader('line', LINE_WGSL);
     lineBGL = device.createBindGroupLayout({
         label: 'line-bgl',
-        entries: [{ binding: 0, visibility: GPUShaderStage.VERTEX | GPUShaderStage.FRAGMENT,
-            buffer: { type: 'uniform', hasDynamicOffset: true, minBindingSize: 80 } }],
+        entries: [{
+            binding: 0, visibility: GPUShaderStage.VERTEX | GPUShaderStage.FRAGMENT,
+            buffer: { type: 'uniform', hasDynamicOffset: true, minBindingSize: 80 }
+        }],
     });
     lineBG = device.createBindGroup({
         label: 'line-bg',
@@ -399,11 +403,11 @@ function ensureLinePipeline() {
 }
 
 function writeLineUniforms(p) {
-    lineUniBuf[0]  = p.uFrom;   lineUniBuf[1]  = p.uTo;
-    lineUniBuf[2]  = p.uMorph;  lineUniBuf[3]  = p.uOpacity;
-    lineUniBuf[4]  = p.uTranslate[0]; lineUniBuf[5] = p.uTranslate[1];
-    lineUniBuf[6]  = p.uScale;  lineUniBuf[7]  = p.uOffset;
-    lineUniBuf[8]  = p.uResolution[0]; lineUniBuf[9] = p.uResolution[1];
+    lineUniBuf[0] = p.uFrom; lineUniBuf[1] = p.uTo;
+    lineUniBuf[2] = p.uMorph; lineUniBuf[3] = p.uOpacity;
+    lineUniBuf[4] = p.uTranslate[0]; lineUniBuf[5] = p.uTranslate[1];
+    lineUniBuf[6] = p.uScale; lineUniBuf[7] = p.uOffset;
+    lineUniBuf[8] = p.uResolution[0]; lineUniBuf[9] = p.uResolution[1];
     lineUniBuf[10] = p.uRotate[0]; lineUniBuf[11] = p.uRotate[1];
     lineUniBuf[12] = p.uThickness; lineUniBuf[13] = 0;
     lineUniBuf[14] = p.uColor[0]; lineUniBuf[15] = p.uColor[1];
@@ -414,15 +418,15 @@ function writeLineUniforms(p) {
 // Correction: buffer de 80 bytes (20 floats) pour couvrir vec3 + pad
 const lineUniBuf2 = new Float32Array(20);
 function writeLineUniforms2(p) {
-    lineUniBuf2[0]  = p.uFrom;   lineUniBuf2[1]  = p.uTo;
-    lineUniBuf2[2]  = p.uMorph;  lineUniBuf2[3]  = p.uOpacity;
-    lineUniBuf2[4]  = p.uTranslate[0]; lineUniBuf2[5] = p.uTranslate[1];
-    lineUniBuf2[6]  = p.uScale;  lineUniBuf2[7]  = p.uOffset;
-    lineUniBuf2[8]  = p.uResolution[0]; lineUniBuf2[9] = p.uResolution[1];
+    lineUniBuf2[0] = p.uFrom; lineUniBuf2[1] = p.uTo;
+    lineUniBuf2[2] = p.uMorph; lineUniBuf2[3] = p.uOpacity;
+    lineUniBuf2[4] = p.uTranslate[0]; lineUniBuf2[5] = p.uTranslate[1];
+    lineUniBuf2[6] = p.uScale; lineUniBuf2[7] = p.uOffset;
+    lineUniBuf2[8] = p.uResolution[0]; lineUniBuf2[9] = p.uResolution[1];
     lineUniBuf2[10] = p.uRotate[0]; lineUniBuf2[11] = p.uRotate[1];
     lineUniBuf2[12] = p.uThickness; lineUniBuf2[13] = 0;
     // Padding to 16-byte alignment (vec3f starts at index 16)
-    lineUniBuf2[14] = 0;         lineUniBuf2[15] = 0; 
+    lineUniBuf2[14] = 0; lineUniBuf2[15] = 0;
     lineUniBuf2[16] = p.uColor[0]; lineUniBuf2[17] = p.uColor[1];
     lineUniBuf2[18] = p.uColor[2]; lineUniBuf2[19] = 0;
 }
@@ -467,25 +471,34 @@ var<private> QUAD: array<vec2f, 6> = array<vec2f,6>(
 struct VOut { @builtin(position) pos: vec4f, @location(0) vPos: vec2f };
 
 @vertex fn vs(@builtin(vertex_index) vi: u32) -> VOut {
-    let fullR = u.uRadius + u.uStrokeWidth;
-    let vPos  = QUAD[vi] * fullR;
+    let vPos  = QUAD[vi] * (u.uRadius + u.uStrokeWidth + 2.0); // +2 for AA margin
     let pos   = vPos + u.uCenter;
     var clip  = (pos / u.uResolution) * 2.0 - 1.0; clip.y = -clip.y;
     return VOut(vec4f(clip,0,1), vPos);
 }
+
 @fragment fn fs(i: VOut) -> @location(0) vec4f {
     let d = length(i.vPos);
-    if (d > u.uRadius + u.uStrokeWidth) { discard; }
+    let edge = u.uRadius;
+    
+    // Antialiasing simple sur le bord
+    let alpha = 1.0 - smoothstep(edge - 1.0, edge + 1.0, d);
+    if (alpha <= 0.0) { discard; }
+    
     var col = u.uColor;
-    if (d > u.uRadius) { col = u.uStrokeColor; }
-    return vec4f(col, u.uOpacity);
+    // Stroke si d > radius
+    if (d > u.uRadius && u.uStrokeWidth > 0.0) {
+        col = u.uStrokeColor;
+    }
+    
+    return vec4f(col, u.uOpacity * alpha);
 }
 `;
 
 let globeBGPipeline = null;
-let globeBGBGL      = null;
-let globeBGBG       = null;
-const globeBGBuf    = new Float32Array(16);
+let globeBGBGL = null;
+let globeBGBG = null;
+const globeBGBuf = new Float32Array(16);
 
 function ensureGlobeBGPipeline() {
     if (globeBGPipeline) return;
@@ -493,8 +506,10 @@ function ensureGlobeBGPipeline() {
     const mod = makeShader('globebg', GLOBE_BG_WGSL);
     globeBGBGL = device.createBindGroupLayout({
         label: 'globebg-bgl',
-        entries: [{ binding: 0, visibility: GPUShaderStage.VERTEX | GPUShaderStage.FRAGMENT,
-            buffer: { type: 'uniform', hasDynamicOffset: true, minBindingSize: 64 } }],
+        entries: [{
+            binding: 0, visibility: GPUShaderStage.VERTEX | GPUShaderStage.FRAGMENT,
+            buffer: { type: 'uniform', hasDynamicOffset: true, minBindingSize: 64 }
+        }],
     });
     globeBGBG = device.createBindGroup({
         label: 'globebg-bg',
@@ -504,7 +519,7 @@ function ensureGlobeBGPipeline() {
     globeBGPipeline = device.createRenderPipeline({
         label: 'globebg-pipeline',
         layout: device.createPipelineLayout({ bindGroupLayouts: [globeBGBGL] }),
-        vertex:   { module: mod, entryPoint: 'vs' },
+        vertex: { module: mod, entryPoint: 'vs' },
         fragment: { module: mod, entryPoint: 'fs', targets: [{ format: presentationFormat, blend: BLEND_OVER }] },
         primitive: { topology: 'triangle-list' },
     });
@@ -527,14 +542,15 @@ export function drawGlobeBackground(pass, p) {
 // ─────────────────────────────────────────────────────────────────────────────
 // 4. DRAW THICK CIRCLE
 // ─────────────────────────────────────────────────────────────────────────────
-// Vertex buffer interleaved: [pA.xy, pB.xy, dir(f32), pad] stride=20
-const CIRCLE_STRIDE    = 5 * 4; // 20 bytes
+// Vertex buffer interleaved: [pA.xy, pB.xy, dir(f32), pad(f32)] stride=24
+const CIRCLE_STRIDE = 6 * 4; // 24 bytes (pA:2, pB:2, dir:1, pad:1)
 const CIRCLE_VB_LAYOUT = [{
     arrayStride: CIRCLE_STRIDE,
     attributes: [
-        { shaderLocation: 0, offset:  0, format: 'float32x2' }, // pA
-        { shaderLocation: 1, offset:  8, format: 'float32x2' }, // pB
-        { shaderLocation: 2, offset: 16, format: 'float32'   }, // dir
+        { shaderLocation: 0, offset: 0, format: 'float32x2' }, // pA
+        { shaderLocation: 1, offset: 8, format: 'float32x2' }, // pB
+        { shaderLocation: 2, offset: 16, format: 'float32' }, // dir
+        { shaderLocation: 3, offset: 20, format: 'float32' }, // pad
     ],
 }];
 
@@ -567,9 +583,9 @@ struct VIn {
 `;
 
 let circlePipeline = null;
-let circleBGL      = null;
-let circleBG       = null;
-const circleBuf    = new Float32Array(12);
+let circleBGL = null;
+let circleBG = null;
+const circleBuf = new Float32Array(12);
 
 function ensureCirclePipeline() {
     if (circlePipeline) return;
@@ -577,8 +593,10 @@ function ensureCirclePipeline() {
     const mod = makeShader('circle', CIRCLE_WGSL);
     circleBGL = device.createBindGroupLayout({
         label: 'circle-bgl',
-        entries: [{ binding: 0, visibility: GPUShaderStage.VERTEX | GPUShaderStage.FRAGMENT,
-            buffer: { type: 'uniform', hasDynamicOffset: true, minBindingSize: 48 } }],
+        entries: [{
+            binding: 0, visibility: GPUShaderStage.VERTEX | GPUShaderStage.FRAGMENT,
+            buffer: { type: 'uniform', hasDynamicOffset: true, minBindingSize: 48 }
+        }],
     });
     circleBG = device.createBindGroup({
         label: 'circle-bg',
@@ -588,7 +606,7 @@ function ensureCirclePipeline() {
     circlePipeline = device.createRenderPipeline({
         label: 'circle-pipeline',
         layout: device.createPipelineLayout({ bindGroupLayouts: [circleBGL] }),
-        vertex:   { module: mod, entryPoint: 'vs', buffers: CIRCLE_VB_LAYOUT },
+        vertex: { module: mod, entryPoint: 'vs', buffers: CIRCLE_VB_LAYOUT },
         fragment: { module: mod, entryPoint: 'fs', targets: [{ format: presentationFormat, blend: BLEND_OVER }] },
         primitive: { topology: 'triangle-list' },
     });
@@ -714,13 +732,13 @@ const TEXT_VB_LAYOUTS = [
     { arrayStride: 8, attributes: [{ shaderLocation: 1, offset: 0, format: 'float32x2' }] }, // uv
 ];
 
-let textPipeline     = null;
+let textPipeline = null;
 let textBGL_Uniforms = null;
-let textBGL_Texture  = null;
-let textBG_Uniforms  = null;
-let textBG_Texture   = null;
-let lastAtlasView    = null;
-const textUniBuf     = new Float32Array(32); // 128 bytes
+let textBGL_Texture = null;
+let textBG_Uniforms = null;
+let textBG_Texture = null;
+let lastAtlasView = null;
+const textUniBuf = new Float32Array(32); // 128 bytes
 
 function ensureTextPipeline() {
     if (textPipeline) return;
@@ -728,8 +746,10 @@ function ensureTextPipeline() {
     const mod = makeShader('text', TEXT_WGSL);
     textBGL_Uniforms = device.createBindGroupLayout({
         label: 'text-bgl-u',
-        entries: [{ binding: 0, visibility: GPUShaderStage.VERTEX | GPUShaderStage.FRAGMENT,
-            buffer: { type: 'uniform', hasDynamicOffset: true, minBindingSize: 144 } }],
+        entries: [{
+            binding: 0, visibility: GPUShaderStage.VERTEX | GPUShaderStage.FRAGMENT,
+            buffer: { type: 'uniform', hasDynamicOffset: true, minBindingSize: 144 }
+        }],
     });
     textBGL_Texture = device.createBindGroupLayout({
         label: 'text-bgl-t',
@@ -746,7 +766,7 @@ function ensureTextPipeline() {
     textPipeline = device.createRenderPipeline({
         label: 'text-pipeline',
         layout: device.createPipelineLayout({ bindGroupLayouts: [textBGL_Uniforms, textBGL_Texture] }),
-        vertex:   { module: mod, entryPoint: 'vs', buffers: TEXT_VB_LAYOUTS },
+        vertex: { module: mod, entryPoint: 'vs', buffers: TEXT_VB_LAYOUTS },
         fragment: { module: mod, entryPoint: 'fs', targets: [{ format: presentationFormat, blend: BLEND_OVER }] },
         primitive: { topology: 'triangle-list' },
     });
@@ -779,22 +799,22 @@ export function drawText(pass, propsArray) {
         ensureAtlasBindGroup(p.uFontAtlas);
 
         let i = 0;
-        textUniBuf[i++] = p.uFrom;   textUniBuf[i++] = p.uTo;
-        textUniBuf[i++] = p.uMorph;  textUniBuf[i++] = p.uOpacity;
+        textUniBuf[i++] = p.uFrom; textUniBuf[i++] = p.uTo;
+        textUniBuf[i++] = p.uMorph; textUniBuf[i++] = p.uOpacity;
         textUniBuf[i++] = p.uTranslate[0]; textUniBuf[i++] = p.uTranslate[1];
-        textUniBuf[i++] = p.uScale;  textUniBuf[i++] = p.uOffset;
+        textUniBuf[i++] = p.uScale; textUniBuf[i++] = p.uOffset;
         textUniBuf[i++] = p.uResolution[0]; textUniBuf[i++] = p.uResolution[1];
         textUniBuf[i++] = p.uRotate[0]; textUniBuf[i++] = p.uRotate[1];
         textUniBuf[i++] = p.aMercator[0]; textUniBuf[i++] = p.aMercator[1];
-        textUniBuf[i++] = p.aNE2[0];      textUniBuf[i++] = p.aNE2[1];
-        textUniBuf[i++] = p.aMollweide[0];textUniBuf[i++] = p.aMollweide[1];
-        textUniBuf[i++] = p.aLonLat[0];   textUniBuf[i++] = p.aLonLat[1];
-        textUniBuf[i++] = p.uColor[0];    textUniBuf[i++] = p.uColor[1];
-        textUniBuf[i++] = p.uColor[2];    textUniBuf[i++] = 0;
-        textUniBuf[i++] = p.uHaloColor[0];textUniBuf[i++] = p.uHaloColor[1];
-        textUniBuf[i++] = p.uHaloColor[2];textUniBuf[i++] = 0;
-        textUniBuf[i++] = p.uHaloThick;   textUniBuf[i++] = p.uSizeMerc;
-        textUniBuf[i++] = p.uSizeNE2;     textUniBuf[i++] = p.uSizeMoll;
+        textUniBuf[i++] = p.aNE2[0]; textUniBuf[i++] = p.aNE2[1];
+        textUniBuf[i++] = p.aMollweide[0]; textUniBuf[i++] = p.aMollweide[1];
+        textUniBuf[i++] = p.aLonLat[0]; textUniBuf[i++] = p.aLonLat[1];
+        textUniBuf[i++] = p.uColor[0]; textUniBuf[i++] = p.uColor[1];
+        textUniBuf[i++] = p.uColor[2]; textUniBuf[i++] = 0;
+        textUniBuf[i++] = p.uHaloColor[0]; textUniBuf[i++] = p.uHaloColor[1];
+        textUniBuf[i++] = p.uHaloColor[2]; textUniBuf[i++] = 0;
+        textUniBuf[i++] = p.uHaloThick; textUniBuf[i++] = p.uSizeMerc;
+        textUniBuf[i++] = p.uSizeNE2; textUniBuf[i++] = p.uSizeMoll;
         // idx 32 →  uSizeOrtho, uAtlasW, uAtlasH, pad  (slots 0-3 du prochain vec4)
         // On a déjà 32 floats = 128 bytes. Besoin de 4 de plus → 36 floats
         // → resize le buffer à 36 floats
@@ -827,28 +847,28 @@ export function drawTextFull(pass, propsArray) {
         ensureAtlasBindGroup(p.uFontAtlas);
 
         let i = 0;
-        textUniBuf36[i++] = p.uFrom;   textUniBuf36[i++] = p.uTo;
-        textUniBuf36[i++] = p.uMorph;  textUniBuf36[i++] = p.uOpacity;
+        textUniBuf36[i++] = p.uFrom; textUniBuf36[i++] = p.uTo;
+        textUniBuf36[i++] = p.uMorph; textUniBuf36[i++] = p.uOpacity;
         textUniBuf36[i++] = p.uTranslate[0]; textUniBuf36[i++] = p.uTranslate[1];
-        textUniBuf36[i++] = p.uScale;  textUniBuf36[i++] = p.uOffset;
+        textUniBuf36[i++] = p.uScale; textUniBuf36[i++] = p.uOffset;
         textUniBuf36[i++] = p.uResolution[0]; textUniBuf36[i++] = p.uResolution[1];
-        textUniBuf36[i++] = p.uRotate[0];     textUniBuf36[i++] = p.uRotate[1];
-        textUniBuf36[i++] = p.aMercator[0];   textUniBuf36[i++] = p.aMercator[1];
-        textUniBuf36[i++] = p.aNE2[0];        textUniBuf36[i++] = p.aNE2[1];
-        textUniBuf36[i++] = p.aMollweide[0];  textUniBuf36[i++] = p.aMollweide[1];
-        textUniBuf36[i++] = p.aLonLat[0];     textUniBuf36[i++] = p.aLonLat[1];
+        textUniBuf36[i++] = p.uRotate[0]; textUniBuf36[i++] = p.uRotate[1];
+        textUniBuf36[i++] = p.aMercator[0]; textUniBuf36[i++] = p.aMercator[1];
+        textUniBuf36[i++] = p.aNE2[0]; textUniBuf36[i++] = p.aNE2[1];
+        textUniBuf36[i++] = p.aMollweide[0]; textUniBuf36[i++] = p.aMollweide[1];
+        textUniBuf36[i++] = p.aLonLat[0]; textUniBuf36[i++] = p.aLonLat[1];
         // Offset 80 / Index 20 : uColor (vec3f, align 16) - no padding needed after vec2 (80 is multiple of 16)
-        textUniBuf36[i++] = p.uColor[0];      textUniBuf36[i++] = p.uColor[1];
-        textUniBuf36[i++] = p.uColor[2];      textUniBuf36[i++] = 0;
+        textUniBuf36[i++] = p.uColor[0]; textUniBuf36[i++] = p.uColor[1];
+        textUniBuf36[i++] = p.uColor[2]; textUniBuf36[i++] = 0;
         // Offset 96 / Index 24 : uHaloColor (vec3f, align 16)
-        textUniBuf36[i++] = p.uHaloColor[0];  textUniBuf36[i++] = p.uHaloColor[1];
-        textUniBuf36[i++] = p.uHaloColor[2];  textUniBuf36[i++] = 0;
+        textUniBuf36[i++] = p.uHaloColor[0]; textUniBuf36[i++] = p.uHaloColor[1];
+        textUniBuf36[i++] = p.uHaloColor[2]; textUniBuf36[i++] = 0;
         // Offset 112 / Index 28
-        textUniBuf36[i++] = p.uHaloThick;     textUniBuf36[i++] = p.uSizeMerc;
-        textUniBuf36[i++] = p.uSizeNE2;       textUniBuf36[i++] = p.uSizeMoll;
+        textUniBuf36[i++] = p.uHaloThick; textUniBuf36[i++] = p.uSizeMerc;
+        textUniBuf36[i++] = p.uSizeNE2; textUniBuf36[i++] = p.uSizeMoll;
         // Offset 128 / Index 32
-        textUniBuf36[i++] = p.uSizeOrtho;     textUniBuf36[i++] = p.uAtlasSize[0];
-        textUniBuf36[i++] = p.uAtlasSize[1];  textUniBuf36[i++] = 0;
+        textUniBuf36[i++] = p.uSizeOrtho; textUniBuf36[i++] = p.uAtlasSize[0];
+        textUniBuf36[i++] = p.uAtlasSize[1]; textUniBuf36[i++] = 0;
 
         const dynOffset = allocSlot(textUniBuf36);
         pass.setBindGroup(0, textBG_Uniforms, [dynOffset]);
