@@ -23,7 +23,7 @@ export function stopAutoRotation() {
 function animateAutoRotation() {
     if (!isAutoRotating) return;
 
-    orthoRotate[0] += 0.5; // Fixed rotation speed
+    orthoRotate[0] -= 0.5; // Fixed rotation speed (West to East)
     requestRedraw();
     autoRotationRequestId = requestAnimationFrame(animateAutoRotation);
 }
