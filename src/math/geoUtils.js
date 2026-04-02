@@ -13,25 +13,25 @@ export function flattenRingsMorph(rings, clampLat = 89.9, activeProjections = nu
         if (i > 0) holes.push(ptsMerc.length / 2);
         for (let j = 0; j < rings[i].length; j++) {
             let pt = rings[i][j];
-            
+
             if (doMerc) {
                 const latMerc = Math.max(-85.0, Math.min(85.0, pt[1]));
                 const pxM = projMercator([pt[0], latMerc]);
                 if (pxM) ptsMerc.push(pxM[0], pxM[1]);
             }
-            
+
             const latGen = Math.max(-clampLat, Math.min(clampLat, pt[1]));
-            
+
             if (doNE2) {
                 const pxN = projNE2([pt[0], latGen]);
                 if (pxN) ptsNE2.push(pxN[0], pxN[1]);
             }
-            
+
             if (doMoll) {
                 const pxMol = projMollweide([pt[0], latGen]);
                 if (pxMol) ptsMoll.push(pxMol[0], pxMol[1]);
             }
-            
+
             if (doLonLat) {
                 ptsLonLat.push(pt[0], latGen);
             }
@@ -104,7 +104,7 @@ export function getThickLineGeometryMorph(rings, clampLat = 89.9, preserveLonEdg
                 const lat = path[i][1];
 
                 const latMerc = Math.max(-85.0, Math.min(85.0, lat));
-                
+
                 if (doMerc) {
                     const pM = projMercator([lon, latMerc]);
                     localMerc.push(pM || [0, 0]);

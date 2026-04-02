@@ -19,7 +19,7 @@ export function setupDataLoaders(deps) {
         redraw
     } = deps;
 
-    const dummyBuffer = gpuBuffer(new Float32Array([0,0,0,0])); // Safe fallback for any attribute
+    const dummyBuffer = gpuBuffer(new Float32Array([0, 0, 0, 0])); // Safe fallback for any attribute
 
     function interleaveLineData(geom) {
         const vCount = geom.sides.length;
@@ -28,33 +28,33 @@ export function setupDataLoaders(deps) {
         for (let vi = 0; vi < vCount; vi++) {
             let k = vi * 26;
             // Merc
-            lineVerts[k+ 0] = geom.p_Merc[vi*2];   lineVerts[k+ 1] = geom.p_Merc[vi*2+1];
-            lineVerts[k+ 2] = geom.pr_Merc[vi*2];  lineVerts[k+ 3] = geom.pr_Merc[vi*2+1];
-            lineVerts[k+ 4] = geom.n_Merc[vi*2];   lineVerts[k+ 5] = geom.n_Merc[vi*2+1];
+            lineVerts[k + 0] = geom.p_Merc[vi * 2]; lineVerts[k + 1] = geom.p_Merc[vi * 2 + 1];
+            lineVerts[k + 2] = geom.pr_Merc[vi * 2]; lineVerts[k + 3] = geom.pr_Merc[vi * 2 + 1];
+            lineVerts[k + 4] = geom.n_Merc[vi * 2]; lineVerts[k + 5] = geom.n_Merc[vi * 2 + 1];
             // NE2
-            lineVerts[k+ 6] = (geom.p_NE2 && geom.p_NE2.length > 0) ? geom.p_NE2[vi*2] : geom.p_Merc[vi*2];
-            lineVerts[k+ 7] = (geom.p_NE2 && geom.p_NE2.length > 0) ? geom.p_NE2[vi*2+1] : geom.p_Merc[vi*2+1];
-            lineVerts[k+ 8] = (geom.pr_NE2 && geom.pr_NE2.length > 0) ? geom.pr_NE2[vi*2] : geom.pr_Merc[vi*2];
-            lineVerts[k+ 9] = (geom.pr_NE2 && geom.pr_NE2.length > 0) ? geom.pr_NE2[vi*2+1] : geom.pr_Merc[vi*2+1];
-            lineVerts[k+10] = (geom.n_NE2 && geom.n_NE2.length > 0) ? geom.n_NE2[vi*2] : geom.n_Merc[vi*2];
-            lineVerts[k+11] = (geom.n_NE2 && geom.n_NE2.length > 0) ? geom.n_NE2[vi*2+1] : geom.n_Merc[vi*2+1];
+            lineVerts[k + 6] = (geom.p_NE2 && geom.p_NE2.length > 0) ? geom.p_NE2[vi * 2] : geom.p_Merc[vi * 2];
+            lineVerts[k + 7] = (geom.p_NE2 && geom.p_NE2.length > 0) ? geom.p_NE2[vi * 2 + 1] : geom.p_Merc[vi * 2 + 1];
+            lineVerts[k + 8] = (geom.pr_NE2 && geom.pr_NE2.length > 0) ? geom.pr_NE2[vi * 2] : geom.pr_Merc[vi * 2];
+            lineVerts[k + 9] = (geom.pr_NE2 && geom.pr_NE2.length > 0) ? geom.pr_NE2[vi * 2 + 1] : geom.pr_Merc[vi * 2 + 1];
+            lineVerts[k + 10] = (geom.n_NE2 && geom.n_NE2.length > 0) ? geom.n_NE2[vi * 2] : geom.n_Merc[vi * 2];
+            lineVerts[k + 11] = (geom.n_NE2 && geom.n_NE2.length > 0) ? geom.n_NE2[vi * 2 + 1] : geom.n_Merc[vi * 2 + 1];
             // Moll
-            lineVerts[k+12] = (geom.p_Moll && geom.p_Moll.length > 0) ? geom.p_Moll[vi*2] : geom.p_Merc[vi*2];
-            lineVerts[k+13] = (geom.p_Moll && geom.p_Moll.length > 0) ? geom.p_Moll[vi*2+1] : geom.p_Merc[vi*2+1];
-            lineVerts[k+14] = (geom.pr_Moll && geom.pr_Moll.length > 0) ? geom.pr_Moll[vi*2] : geom.pr_Merc[vi*2];
-            lineVerts[k+15] = (geom.pr_Moll && geom.pr_Moll.length > 0) ? geom.pr_Moll[vi*2+1] : geom.pr_Merc[vi*2+1];
-            lineVerts[k+16] = (geom.n_Moll && geom.n_Moll.length > 0) ? geom.n_Moll[vi*2] : geom.n_Merc[vi*2];
-            lineVerts[k+17] = (geom.n_Moll && geom.n_Moll.length > 0) ? geom.n_Moll[vi*2+1] : geom.n_Merc[vi*2+1];
+            lineVerts[k + 12] = (geom.p_Moll && geom.p_Moll.length > 0) ? geom.p_Moll[vi * 2] : geom.p_Merc[vi * 2];
+            lineVerts[k + 13] = (geom.p_Moll && geom.p_Moll.length > 0) ? geom.p_Moll[vi * 2 + 1] : geom.p_Merc[vi * 2 + 1];
+            lineVerts[k + 14] = (geom.pr_Moll && geom.pr_Moll.length > 0) ? geom.pr_Moll[vi * 2] : geom.pr_Merc[vi * 2];
+            lineVerts[k + 15] = (geom.pr_Moll && geom.pr_Moll.length > 0) ? geom.pr_Moll[vi * 2 + 1] : geom.pr_Merc[vi * 2 + 1];
+            lineVerts[k + 16] = (geom.n_Moll && geom.n_Moll.length > 0) ? geom.n_Moll[vi * 2] : geom.n_Merc[vi * 2];
+            lineVerts[k + 17] = (geom.n_Moll && geom.n_Moll.length > 0) ? geom.n_Moll[vi * 2 + 1] : geom.n_Merc[vi * 2 + 1];
             // LL
-            lineVerts[k+18] = (geom.p_LonLat && geom.p_LonLat.length > 0) ? geom.p_LonLat[vi*2] : geom.p_Merc[vi*2];
-            lineVerts[k+19] = (geom.p_LonLat && geom.p_LonLat.length > 0) ? geom.p_LonLat[vi*2+1] : geom.p_Merc[vi*2+1];
-            lineVerts[k+20] = (geom.pr_LonLat && geom.pr_LonLat.length > 0) ? geom.pr_LonLat[vi*2] : geom.pr_Merc[vi*2];
-            lineVerts[k+21] = (geom.pr_LonLat && geom.pr_LonLat.length > 0) ? geom.pr_LonLat[vi*2+1] : geom.pr_Merc[vi*2+1];
-            lineVerts[k+22] = (geom.n_LonLat && geom.n_LonLat.length > 0) ? geom.n_LonLat[vi*2] : geom.n_Merc[vi*2];
-            lineVerts[k+23] = (geom.n_LonLat && geom.n_LonLat.length > 0) ? geom.n_LonLat[vi*2+1] : geom.n_Merc[vi*2+1];
+            lineVerts[k + 18] = (geom.p_LonLat && geom.p_LonLat.length > 0) ? geom.p_LonLat[vi * 2] : geom.p_Merc[vi * 2];
+            lineVerts[k + 19] = (geom.p_LonLat && geom.p_LonLat.length > 0) ? geom.p_LonLat[vi * 2 + 1] : geom.p_Merc[vi * 2 + 1];
+            lineVerts[k + 20] = (geom.pr_LonLat && geom.pr_LonLat.length > 0) ? geom.pr_LonLat[vi * 2] : geom.pr_Merc[vi * 2];
+            lineVerts[k + 21] = (geom.pr_LonLat && geom.pr_LonLat.length > 0) ? geom.pr_LonLat[vi * 2 + 1] : geom.pr_Merc[vi * 2 + 1];
+            lineVerts[k + 22] = (geom.n_LonLat && geom.n_LonLat.length > 0) ? geom.n_LonLat[vi * 2] : geom.n_Merc[vi * 2];
+            lineVerts[k + 23] = (geom.n_LonLat && geom.n_LonLat.length > 0) ? geom.n_LonLat[vi * 2 + 1] : geom.n_Merc[vi * 2 + 1];
             // Side + Pad
-            lineVerts[k+24] = geom.sides[vi];
-            lineVerts[k+25] = 0;
+            lineVerts[k + 24] = geom.sides[vi];
+            lineVerts[k + 25] = 0;
         }
         return gpuBuffer(lineVerts);
     }
@@ -161,11 +161,11 @@ export function setupDataLoaders(deps) {
                     for (let side of [1, -1]) {
                         const k = vOffset * 26;
                         const numProjsAvailable = (stride === 8) ? 4 : 1;
-                        
+
                         for (let p = 0; p < 4; p++) {
                             const po = (stride === 8) ? p * 2 : 0;
                             const destOff = p * 6;
-                            
+
                             const baseIdx = cur * stride + po;
                             const prevIdx = prev * stride + po;
                             const nextIdx = next * stride + po;
@@ -186,7 +186,7 @@ export function setupDataLoaders(deps) {
                         const nextIRel = (i === loopLen - 1) ? 0 : i + 1;
                         const currV = vOffset - 2;
                         const nextV = vPathStart + nextIRel * 2;
-                        lineElementsArray[eOffset++] = currV;     lineElementsArray[eOffset++] = currV + 1; lineElementsArray[eOffset++] = nextV;
+                        lineElementsArray[eOffset++] = currV; lineElementsArray[eOffset++] = currV + 1; lineElementsArray[eOffset++] = nextV;
                         lineElementsArray[eOffset++] = currV + 1; lineElementsArray[eOffset++] = nextV + 1; lineElementsArray[eOffset++] = nextV;
                     }
                 }
@@ -197,15 +197,15 @@ export function setupDataLoaders(deps) {
             const renderItem = {
                 feature,
                 box: m.bboxes.merc,
-                posMercator:  buf_pM,
-                posNE2:       stride === 8 ? gpuBuffer(pN)  : buf_pM,
+                posMercator: buf_pM,
+                posNE2: stride === 8 ? gpuBuffer(pN) : buf_pM,
                 posMollweide: stride === 8 ? gpuBuffer(pMo) : buf_pM,
-                posLonLat:    stride === 8 ? gpuBuffer(pL)  : buf_pM,
+                posLonLat: stride === 8 ? gpuBuffer(pL) : buf_pM,
                 colors: gpuBuffer(cols),
-                count:  tCount,
+                count: tCount,
                 lineVertexBuffer: totalLineVerts > 0 ? gpuBuffer(lineVerts) : null,
                 elements: lineElementsArray.length > 0 ? gpuElements({ data: lineElementsArray }) : null,
-                isRegion:  opts.isRegion,
+                isRegion: opts.isRegion,
                 parentIso: m.parentIso
             };
 
@@ -365,19 +365,19 @@ export function setupDataLoaders(deps) {
 
         // We must ensure that ALL Vertex Buffers have the same vertex count to avoid WebGPU draw errors,
         // even if the shader doesn't use the inactive projections.
-        const buf_pM   = pM.length > 0   ? gpuBuffer(pM) : null;
-        const buf_pN   = pN.length > 0   ? gpuBuffer(pN) : null;
-        const buf_pMo  = pMo.length > 0  ? gpuBuffer(pMo) : null;
-        const buf_pL   = pL.length > 0   ? gpuBuffer(pL) : null;
+        const buf_pM = pM.length > 0 ? gpuBuffer(pM) : null;
+        const buf_pN = pN.length > 0 ? gpuBuffer(pN) : null;
+        const buf_pMo = pMo.length > 0 ? gpuBuffer(pMo) : null;
+        const buf_pL = pL.length > 0 ? gpuBuffer(pL) : null;
 
         // The fallback should be any of the non-null buffers.
         const anyBuf = buf_pN || buf_pMo || buf_pL || buf_pM || dummyBuffer;
 
         mapState.bgRenderData = {
-            posMercator:  buf_pM  || anyBuf,
-            posNE2:       buf_pN  || anyBuf,
+            posMercator: buf_pM || anyBuf,
+            posNE2: buf_pN || anyBuf,
             posMollweide: buf_pMo || anyBuf,
-            posLonLat:    buf_pL  || anyBuf,
+            posLonLat: buf_pL || anyBuf,
             uv: gpuBuffer(uvs),
             colors: gpuBuffer(cols),
             barycentric: gpuBuffer(barys),
@@ -564,10 +564,10 @@ export function setupDataLoaders(deps) {
                 indices: allIndices
             };
 
-            const buf_pM  = allPosMerc.length > 0   ? gpuBuffer(allPosMerc) : null;
-            const buf_pN  = allPosNE2.length > 0    ? gpuBuffer(allPosNE2) : null;
-            const buf_pMo = allPosMoll.length > 0   ? gpuBuffer(allPosMoll) : null;
-            const buf_pL  = allPosLonLat.length > 0 ? gpuBuffer(allPosLonLat) : null;
+            const buf_pM = allPosMerc.length > 0 ? gpuBuffer(allPosMerc) : null;
+            const buf_pN = allPosNE2.length > 0 ? gpuBuffer(allPosNE2) : null;
+            const buf_pMo = allPosMoll.length > 0 ? gpuBuffer(allPosMoll) : null;
+            const buf_pL = allPosLonLat.length > 0 ? gpuBuffer(allPosLonLat) : null;
 
             const anyBuf = buf_pN || buf_pMo || buf_pL || buf_pM || dummyBuffer;
 
@@ -587,10 +587,10 @@ export function setupDataLoaders(deps) {
 
                     return geometryBoxProjected(v.geometry, projection);
                 })(),
-                posMercator:  buf_pM  || anyBuf,
-                posNE2:       buf_pN  || anyBuf,
+                posMercator: buf_pM || anyBuf,
+                posNE2: buf_pN || anyBuf,
                 posMollweide: buf_pMo || anyBuf,
-                posLonLat:    buf_pL  || anyBuf,
+                posLonLat: buf_pL || anyBuf,
                 colors: gpuBuffer(allColors), uv: gpuBuffer(allUVs),
                 count: allColors.length,
                 lineVertexBuffer: allSides.length > 0 ? interleaveLineData(combinedGeom) : null,

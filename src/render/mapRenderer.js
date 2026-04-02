@@ -220,7 +220,7 @@ export function createRenderer(deps) {
         }
 
         // ── Contour carte ──────────────────────────────────────────────────────
-        if (true) {
+        if (morphState.uTo !== 3.0) {
             if (outlineHorizontal) {
                 drawThickLines(pass, [mkProps({ ...outlineHorizontal, uThickness: dynamicThickness * 2.0, uColor: outlineColor, uOpacity: 1.0 })]);
             }
