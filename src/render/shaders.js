@@ -72,31 +72,28 @@ struct Uniforms {
     uMorph        : f32,
     uOpacity      : f32,
     uTranslate    : vec2f,
-    uScale        : f32,
+    uScale         : f32,
     uOffset       : f32,
     uResolution   : vec2f,
     uRotate       : vec2f,
-    uShowSatellite: f32,
-    _pad          : f32,
+    _p1           : f32,
+    _p2           : f32,
 };
 
 @group(0) @binding(0) var<uniform> u : Uniforms;
-@group(1) @binding(0) var uSampler  : sampler;
-@group(1) @binding(1) var uTex      : texture_2d<f32>;
+// Satellite supprimé
 
 struct VIn {
     @location(0) aMerc  : vec2f,
     @location(1) aNE2   : vec2f,
     @location(2) aMoll  : vec2f,
     @location(3) aLL    : vec2f,
-    @location(4) aUV    : vec2f,
-    @location(5) aColor : vec3f,
+    @location(4) aColor : vec3f,
 };
 struct VOut {
     @builtin(position) pos : vec4f,
     @location(0) vColor    : vec3f,
-    @location(1) vUV       : vec2f,
-    @location(2) vZ        : f32,
+    @location(1) vZ        : f32,
 };
 
 const PI = 3.14159265358979323846f;
@@ -115,7 +112,7 @@ fn getPos(idx: f32, m: vec2f, n: vec2f, mo: vec2f, ortho: vec3f, rawM: vec2f) ->
 
 @vertex fn vs(i: VIn) -> VOut {
     var o: VOut;
-    o.vColor = i.aColor; o.vUV = i.aUV;
+    o.vColor = i.aColor;
     let center = u.uResolution / 2.0;
 
     var cm = ((i.aMerc  * 1.333333f) * u.uScale + u.uTranslate + center + vec2f(u.uOffset,0));
@@ -144,9 +141,7 @@ fn getPos(idx: f32, m: vec2f, n: vec2f, mo: vec2f, ortho: vec3f, rawM: vec2f) ->
 
 @fragment fn fs(i: VOut) -> @location(0) vec4f {
     if (i.vZ < -0.1 && (u.uFrom > 2.5 || u.uTo > 2.5)) { discard; }
-    var col = i.vColor;
-    if (u.uShowSatellite > 0.5) { col = textureSample(uTex, uSampler, i.vUV).rgb; }
-    return vec4f(col, u.uOpacity);
+    return vec4f(i.vColor, u.uOpacity);
 }
 `;
 
@@ -156,8 +151,7 @@ const POLY_VB_LAYOUTS = [
     { arrayStride: 8, attributes: [{ shaderLocation: 1, offset: 0, format: 'float32x2' }] }, // aNE2
     { arrayStride: 8, attributes: [{ shaderLocation: 2, offset: 0, format: 'float32x2' }] }, // aMoll
     { arrayStride: 8, attributes: [{ shaderLocation: 3, offset: 0, format: 'float32x2' }] }, // aLL
-    { arrayStride: 8, attributes: [{ shaderLocation: 4, offset: 0, format: 'float32x2' }] }, // aUV
-    { arrayStride: 12, attributes: [{ shaderLocation: 5, offset: 0, format: 'float32x3' }] }, // aColor
+    { arrayStride: 12, attributes: [{ shaderLocation: 4, offset: 0, format: 'float32x3' }] }, // aColor
 ];
 
 let polyPipeline = null;
@@ -179,13 +173,6 @@ function ensurePolyPipeline() {
             buffer: { type: 'uniform', hasDynamicOffset: true, minBindingSize: 56 }
         }],
     });
-    polyBGL_Texture = device.createBindGroupLayout({
-        label: 'poly-bgl-t',
-        entries: [
-            { binding: 0, visibility: GPUShaderStage.FRAGMENT, sampler: { type: 'filtering' } },
-            { binding: 1, visibility: GPUShaderStage.FRAGMENT, texture: { sampleType: 'float' } },
-        ],
-    });
 
     polyBG_Uniforms = device.createBindGroup({
         label: 'poly-bg-u',
@@ -195,27 +182,13 @@ function ensurePolyPipeline() {
 
     polyPipeline = device.createRenderPipeline({
         label: 'polygon-pipeline',
-        layout: device.createPipelineLayout({ bindGroupLayouts: [polyBGL_Uniforms, polyBGL_Texture] }),
+        layout: device.createPipelineLayout({ bindGroupLayouts: [polyBGL_Uniforms] }),
         vertex: { module: mod, entryPoint: 'vs', buffers: POLY_VB_LAYOUTS },
         fragment: { module: mod, entryPoint: 'fs', targets: [{ format: presentationFormat, blend: BLEND_OVER }] },
         primitive: { topology: 'triangle-list' },
     });
 }
 
-function ensurePolyTexBindGroup(texFn) {
-    const view = texFn._gpuView;
-    if (view !== lastSatTexView) {
-        lastSatTexView = view;
-        polyBG_Texture = device.createBindGroup({
-            label: 'poly-bg-t',
-            layout: polyBGL_Texture,
-            entries: [
-                { binding: 0, resource: texFn._gpuSampler },
-                { binding: 1, resource: view },
-            ],
-        });
-    }
-}
 
 const polyUniformBuf = new Float32Array(16); // 64 bytes / 4
 
@@ -226,7 +199,7 @@ function writePolyUniforms(p) {
     polyUniformBuf[6] = p.uScale; polyUniformBuf[7] = p.uOffset;
     polyUniformBuf[8] = p.uResolution[0]; polyUniformBuf[9] = p.uResolution[1];
     polyUniformBuf[10] = p.uRotate[0]; polyUniformBuf[11] = p.uRotate[1];
-    polyUniformBuf[12] = p.uShowSatellite; polyUniformBuf[13] = 0;
+    polyUniformBuf[12] = 0; polyUniformBuf[13] = 0;
 }
 
 /**
@@ -242,17 +215,14 @@ export function drawPolygons(pass, propsArray) {
 
     for (const p of items) {
         if (!p.posMercator || p.count <= 0) continue;
-        ensurePolyTexBindGroup(p.uSatelliteTexture);
         writePolyUniforms(p);
         const dynOffset = allocSlot(polyUniformBuf);
         pass.setBindGroup(0, polyBG_Uniforms, [dynOffset]);
-        pass.setBindGroup(1, polyBG_Texture);
         pass.setVertexBuffer(0, p.posMercator._gpuBuffer);
         pass.setVertexBuffer(1, p.posNE2._gpuBuffer);
         pass.setVertexBuffer(2, p.posMollweide._gpuBuffer);
         pass.setVertexBuffer(3, p.posLonLat._gpuBuffer);
-        pass.setVertexBuffer(4, p.uv._gpuBuffer);
-        pass.setVertexBuffer(5, p.colors._gpuBuffer);
+        pass.setVertexBuffer(4, p.colors._gpuBuffer);
         pass.draw(p.count);
     }
 }

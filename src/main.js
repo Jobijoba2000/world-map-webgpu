@@ -7,7 +7,7 @@ import { appState } from './state/appState.js';
 import { mapState } from './state/mapState.js';
 import { Sidebar } from './ui/Sidebar.js';
 import { setupInteractions } from './core/interactions.js';
-import { createRenderer, setSatelliteVariant, setSatelliteMonth, ensureSatelliteLoaded } from './render/mapRenderer.js';
+import { createRenderer } from './render/mapRenderer.js';
 import { setupDataLoaders } from './data/dataLoaders.js';
 import { getProvider } from './providers.js';
 
@@ -21,41 +21,6 @@ async function startApp() {
   }
 
 
-// Satellite Variants Selector Logic
-const satelliteSelector = document.getElementById('satellite-selector');
-const variantButtons = document.querySelectorAll('.variant-btn');
-const monthButtons = document.querySelectorAll('.month-btn');
-
-function updateSatelliteSelectorVisibility(show) {
-  if (show) {
-    satelliteSelector.classList.remove('hidden');
-  } else {
-    satelliteSelector.classList.add('hidden');
-  }
-}
-
-variantButtons.forEach(btn => {
-  btn.addEventListener('click', () => {
-    const variant = btn.getAttribute('data-variant');
-    setSatelliteVariant(variant);
-
-    // Update active state in UI
-    variantButtons.forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-  });
-});
-
-monthButtons.forEach(btn => {
-  btn.addEventListener('click', () => {
-    if (btn.hasAttribute('disabled')) return;
-    const month = btn.getAttribute('data-month');
-    setSatelliteMonth(month);
-
-    // Update active state in UI
-    monthButtons.forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-  });
-});
 
   const fontAtlas = createFontAtlas(null, {
     fontSize: 48,
@@ -65,8 +30,6 @@ monthButtons.forEach(btn => {
 appState.initFromUrl();
 const sidebar = new Sidebar();
 
-// Initial visibility
-updateSatelliteSelectorVisibility(appState.get('showSatellite'));
 
 const currentProvider = getProvider();
 
@@ -135,10 +98,6 @@ appState.subscribe((state, key, value) => {
     case 'default_quality':
       if (loaders) loaders.loadGlobalData();
       break;
-    case 'showSatellite':
-      updateSatelliteSelectorVisibility(value);
-      if (value) ensureSatelliteLoaded();
-      break;
     case 'showFPS':
       const fpsElem = document.getElementById('fps-counter');
       if (value) fpsElem.classList.remove('hidden');
@@ -160,7 +119,6 @@ setRedrawCallback(redraw);
 setRebuildCallback(loaders.rebuildGeometry);
 initCamera();
 loaders.loadGlobalData();
-if (appState.get('showSatellite')) ensureSatelliteLoaded();
 
 // Space bar to toggle auto-rotation in orthographic mode
 window.addEventListener('keydown', (e) => {

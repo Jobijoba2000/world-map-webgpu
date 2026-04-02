@@ -24,7 +24,7 @@ export const defaultConfig = {
     // View
     projection: 'mercator',
     default_quality: '110m',
-    showSatellite: false,
+    default_quality: '110m',
     showStrokes: true,
     showLabels: true,
     showColors: true,

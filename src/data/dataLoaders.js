@@ -202,7 +202,6 @@ export function setupDataLoaders(deps) {
                 posMollweide: stride === 8 ? gpuBuffer(pMo) : buf_pM,
                 posLonLat:    stride === 8 ? gpuBuffer(pL)  : buf_pM,
                 colors: gpuBuffer(cols),
-                uv:     gpuBuffer(uvs),
                 count:  tCount,
                 lineVertexBuffer: totalLineVerts > 0 ? gpuBuffer(lineVerts) : null,
                 elements: lineElementsArray.length > 0 ? gpuElements({ data: lineElementsArray }) : null,

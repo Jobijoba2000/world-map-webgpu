@@ -5,58 +5,7 @@ import { buffer as gpuBuffer } from './gpu.js';
 import { appState } from '../state/appState.js';
 import { parseHexColor } from '../math/geoUtils.js';
 
-let currentMonth = '07_july';
-let currentVariant = 'extreme';
-
-// ─── Satellite texture ────────────────────────────────────────────────────────
-// Importé dynamiquement depuis gpu.js — mais device doit être prêt d'abord.
-// On utilise un wrapper qui sera initialisé au premier appel.
-let satelliteTextureFn = null;
-let isSatelliteLoading = false;
-const satelliteImage = new Image();
-satelliteImage.crossOrigin = 'anonymous';
-
-function getSatelliteTexture() {
-    if (!satelliteTextureFn) {
-        // Texture 1×1 noire par défaut
-        const { texture } = await_import_gpu();
-        satelliteTextureFn = texture();
-    }
-    return satelliteTextureFn;
-}
-
-// Import dynamique pour éviter la circularité au chargement
-let _gpuMod = null;
-async function importGpu() {
-    if (!_gpuMod) _gpuMod = await import('./gpu.js');
-    return _gpuMod;
-}
-
-// Initialisation synchrone de la texture satellite (appelée après initGPU)
-export function initSatelliteTexture() {
-    import('./gpu.js').then(mod => {
-        satelliteTextureFn = mod.texture();
-    });
-}
-
-satelliteImage.onload = () => {
-    isSatelliteLoading = false;
-    if (satelliteTextureFn) {
-        satelliteTextureFn({ data: satelliteImage });
-    }
-};
-
-function updateSatelliteSource() {
-    if (!appState.get('showSatellite')) return;
-    isSatelliteLoading = true;
-    satelliteImage.src = `/textures/satellite/${currentMonth}/${currentVariant}.jpg`;
-}
-
-export function ensureSatelliteLoaded() {
-    if (appState.get('showSatellite') && !satelliteImage.src) updateSatelliteSource();
-}
-export function setSatelliteVariant(v) { currentVariant = v; updateSatelliteSource(); }
-export function setSatelliteMonth(m) { currentMonth = m; updateSatelliteSource(); }
+// Gestion satellite supprimée
 
 // ─── Dense outline ────────────────────────────────────────────────────────────
 export function getDenseOutline() {
@@ -129,8 +78,6 @@ export function createRenderer(deps) {
         }
     });
 
-    // Après init GPU, on crée la texture satellite
-    initSatelliteTexture();
 
     return function redraw() {
         // ── Début frame ──────────────────────────────────────────────────────
@@ -147,12 +94,10 @@ export function createRenderer(deps) {
         const isAnyLoaded = loadedRegions.size > 0;
         const exclusiveMode = getExclusiveFocusMode();
         const currentQuality = appState.get('default_quality') || '10m';
-        const showSatellite = appState.get('showSatellite');
         const showStrokes = appState.get('showStrokes');
         const showLabels = appState.get('showLabels');
         const showColors = appState.get('showColors');
 
-        const satTex = satelliteTextureFn || { _gpuView: null, _gpuSampler: null };
 
         // ── Base props (partagés) ─────────────────────────────────────────────
         const baseProps = {
@@ -162,8 +107,6 @@ export function createRenderer(deps) {
             uRotate: orthoRotate,
             uOpacity: 1.0,
             uOffset: 0.0,
-            uShowSatellite: showSatellite ? 1.0 : 0.0,
-            uSatelliteTexture: satTex,
         };
 
         // ── Collecte render lists ─────────────────────────────────────────────
@@ -251,7 +194,7 @@ export function createRenderer(deps) {
 
         // ─ drawElements helper ────────────────────────────────────────────────
         const drawElements = (triList, lineList, overrideColor) => {
-            if (triList.length > 0 && (showColors || showSatellite)) {
+            if (triList.length > 0 && showColors) {
                 drawPolygons(pass, triList.map(t => mkProps(t)));
             }
             if (lineList.length > 0 && showStrokes) {
@@ -262,12 +205,12 @@ export function createRenderer(deps) {
         };
 
         // ── Background (océan plat) ───────────────────────────────────────────
-        if (bgRenderData && (morphState.uTo !== 3.0 || showSatellite) && (showColors || showSatellite)) {
+        if (bgRenderData && morphState.uTo !== 3.0 && showColors) {
             drawPolygons(pass, [mkProps(bgRenderData)]);
         }
 
         // ── Graticules ────────────────────────────────────────────────────────
-        if (graticulesEnabled && graticuleData && morphState.uTo !== 3.0) {
+        if (graticulesEnabled && graticuleData) {
             drawThickLines(pass, [mkProps({
                 ...graticuleData,
                 uThickness: gratThickness,
@@ -277,7 +220,7 @@ export function createRenderer(deps) {
         }
 
         // ── Contour carte ──────────────────────────────────────────────────────
-        if (morphState.uTo !== 3.0) {
+        if (true) {
             if (outlineHorizontal) {
                 drawThickLines(pass, [mkProps({ ...outlineHorizontal, uThickness: dynamicThickness * 2.0, uColor: outlineColor, uOpacity: 1.0 })]);
             }
